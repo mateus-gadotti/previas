@@ -222,7 +222,7 @@ footer .previa strong{color:#aab0bb;font-weight:700}
  var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
  var d=map[g('weekday')],m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
  var on=(H[d]||[]).some(function(r){return m>=r[0]&&m<r[1]});
- var s=document.getElementById('status');s.textContent=on?'Aberto agora':'Fechado agora';s.className='aberto '+(on?'on':'off');
+ var s=document.getElementById('status');if(s.hidden)return;s.textContent=on?'Aberto agora':'Fechado agora';s.className='aberto '+(on?'on':'off');
  var li=document.querySelector('#horarios li[data-d="'+d+'"]');if(li)li.classList.add('hoje');
 })();
 </script>
