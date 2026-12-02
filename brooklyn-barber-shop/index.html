@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brooklyn Barber Shop — Barbearia em Jaraguá do Sul/SC</title>
+<meta name="description" content="Brooklyn Barber Shop, barbearia em Jaraguá do Sul/SC. Nota 4,9 no Google. Fale pelo WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#b45309">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#b45309;--c2:#d4a017;--c3:#111111;--soft:#f5f1e8;--ink:#141414;--grad:linear-gradient(135deg,#0a0a0a 0,#1f1a12 55%,#3d2f14 100%);--raio:22px;--sombra:0 14px 38px rgba(0,0,0,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Barlow','Segoe UI',sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.logo,.btn{font-family:'Anton','Barlow Condensed','Arial Narrow',sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;letter-spacing:-.01em;line-height:1.1}
+.logo i{font-style:normal;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--grad);font-size:1.2rem;flex:none}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--c1)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 26px;font-weight:600;font-size:1.02rem;border:0;cursor:pointer;transition:.2s transform,.2s box-shadow;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#22c55e;color:#fff;box-shadow:0 10px 24px rgba(34,197,94,.35)}
+.btn-ghost{background:#fff;color:var(--c1);box-shadow:0 8px 20px rgba(0,0,0,.14)}
+.btn-c{background:var(--c1);color:#fff}
+.btn svg{width:22px;height:22px;flex:none}
+.nav .btn{padding:10px 20px;font-size:.93rem}
+.hero{position:relative;overflow:hidden;color:#fff;background:var(--grad)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 420px at 88% -10%,rgba(255,255,255,.22),transparent 60%),radial-gradient(700px 400px at -5% 110%,rgba(255,255,255,.14),transparent 55%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:76px 0 128px}
+.chip{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:7px 16px;border-radius:999px;font-weight:700;font-size:.9rem}
+.chip .st{color:#fcd34d;letter-spacing:2px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.08;margin:20px 0 16px;font-weight:700;letter-spacing:-.015em}
+.hero p.lead{font-size:1.15rem;max-width:34em;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero-meta{display:flex;gap:30px;margin-top:32px;flex-wrap:wrap}
+.hero-meta div{font-size:.9rem;opacity:.95}
+.hero-meta strong{display:block;font-family:'Anton','Barlow Condensed','Arial Narrow',sans-serif;font-size:1.55rem;line-height:1.15}
+.wave{position:absolute;left:0;right:0;bottom:-1px;line-height:0}.wave svg{display:block;width:100%;height:84px}
+.art{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:center}
+.blob{position:absolute;inset:6%;background:rgba(255,255,255,.14);border-radius:46% 54% 58% 42%/48% 44% 56% 52%;animation:morph 9s ease-in-out infinite}
+@keyframes morph{50%{border-radius:58% 42% 44% 56%/54% 56% 44% 46%}}
+.em{position:absolute;filter:drop-shadow(0 12px 12px rgba(0,0,0,.25));animation:flut 5s ease-in-out infinite;line-height:1}
+.em.e1{top:6%;left:10%;font-size:5.4rem}.em.e2{top:12%;right:4%;font-size:6.2rem;animation-delay:-1.5s}
+.em.e3{bottom:8%;left:4%;font-size:6rem;animation-delay:-3s}.em.e4{bottom:6%;right:10%;font-size:5rem;animation-delay:-2s}
+.em.e5{top:40%;left:38%;font-size:4rem;animation-delay:-.8s}
+@keyframes flut{50%{transform:translateY(-12px) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.em,.blob{animation:none}}
+section{padding:80px 0}
+.tag{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c2);margin-bottom:10px}
+.tit{font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.12;font-weight:700;letter-spacing:-.01em}
+.sub{opacity:.72;font-size:1.08rem;max-width:40em;margin-top:12px}
+.head{margin-bottom:42px}.head.c{text-align:center}.head.c .sub{margin-inline:auto}
+#produtos{background:var(--soft)}
+.grid-cat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{position:relative;background:#fff;border-radius:var(--raio);padding:24px 20px 22px;box-shadow:0 6px 22px rgba(0,0,0,.06);transition:.25s transform,.25s box-shadow;overflow:hidden}
+.cat:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.cat .ic{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;font-size:1.9rem;margin-bottom:14px;background:var(--grad);transform:rotate(-5deg)}
+.cat h3{font-size:1.12rem;font-weight:600;margin-bottom:6px;line-height:1.25}
+.cat p{font-size:.92rem;opacity:.72;line-height:1.5}
+.cat::after{content:"";position:absolute;right:-30px;top:-30px;width:96px;height:96px;border-radius:50%;opacity:.1;background:var(--c2)}
+.ilus{display:inline-block;margin-top:12px;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.65;background:rgba(0,0,0,.06);border-radius:999px;padding:3px 10px}
+.aviso{margin-top:26px;text-align:center;font-size:.9rem;opacity:.65}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{border-radius:var(--raio);padding:30px;background:var(--soft)}
+.feat b{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--grad);font-size:1.6rem;margin-bottom:14px}
+.feat h3{font-size:1.2rem;margin-bottom:6px}.feat p{opacity:.75}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.sobre ul{list-style:none;margin-top:20px;display:grid;gap:12px}
+.sobre li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.sobre li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:#22c55e;color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;margin-top:2px}
+.sobre-art{background:var(--soft);border-radius:32px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.num{background:#fff;border-radius:20px;padding:22px 14px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.07)}
+.num strong{display:block;font-family:'Anton','Barlow Condensed','Arial Narrow',sans-serif;font-size:2rem;line-height:1.15;color:var(--c1)}
+.num span{font-size:.85rem;opacity:.7;font-weight:600}
+#avaliacoes{background:var(--soft)}
+.rating{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px}
+.nota{background:#fff;border-radius:var(--raio);padding:34px;text-align:center;box-shadow:var(--sombra)}
+.nota .n{font-family:'Anton','Barlow Condensed','Arial Narrow',sans-serif;font-size:4.8rem;line-height:1;font-weight:700;color:var(--c1)}
+.estrelas{color:#f59e0b;font-size:1.6rem;letter-spacing:4px;margin:6px 0}
+.nota p{opacity:.75;font-weight:700}
+.g{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:800;font-size:.9rem;color:#4285f4}
+.dep{background:#fff;border:2px dashed rgba(0,0,0,.18);border-radius:var(--raio);padding:34px;display:flex;flex-direction:column;justify-content:center}
+.dep h3{font-size:1.3rem;margin-bottom:8px;color:var(--c1)}.dep p{opacity:.75}
+.rating>*,.info>*{min-width:0}.dep .btn{white-space:normal;margin-top:16px;align-self:flex-start;padding:12px 22px;font-size:.96rem}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.card{background:#fff;border-radius:var(--raio);padding:30px;box-shadow:var(--sombra);border:1px solid rgba(0,0,0,.06)}
+.card h3{font-size:1.35rem;margin-bottom:8px}
+.aberto{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.85rem;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.aberto.on{background:#dcfce7;color:#15803d}.aberto.off{background:#fee2e2;color:#b91c1c}
+.aberto::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+.horarios{list-style:none}
+.horarios li{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:12px;font-weight:600}
+.horarios li:nth-child(odd){background:rgba(0,0,0,.035)}
+.horarios li.hoje{background:var(--c1);color:#fff;font-weight:800}
+.horarios li span:last-child{text-align:right}
+.mapa{height:160px;border-radius:18px;margin:14px 0 18px;position:relative;overflow:hidden;background:linear-gradient(90deg,transparent 48%,#fff 48%,#fff 52%,transparent 52%) 0 0/120px 100%,linear-gradient(0deg,transparent 46%,#fff 46%,#fff 54%,transparent 54%) 0 0/100% 70px,linear-gradient(135deg,#dbeafe,#e0f2fe 50%,#dcfce7)}
+.mapa::before{content:"";position:absolute;left:-10%;top:30%;width:130%;height:14px;background:#fde68a;transform:rotate(-14deg)}
+.pin{position:absolute;left:50%;top:44%;width:42px;height:42px;margin:-42px 0 0 -21px;background:var(--c2);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 8px 16px rgba(0,0,0,.3)}
+.pin::after{content:"";position:absolute;inset:12px;background:#fff;border-radius:50%}
+.contato{display:grid;gap:10px;margin-bottom:18px}
+.contato div{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.contato b{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);display:grid;place-items:center}
+.final{background:var(--grad);color:#fff;text-align:center;border-radius:36px;padding:60px 26px;margin-top:64px}
+.final h2{font-size:clamp(1.8rem,3.8vw,2.7rem);line-height:1.12;font-weight:700}
+.final p{opacity:.95;margin:12px auto 26px;max-width:34em;font-size:1.08rem}
+footer{background:#14171c;color:#c5c9d1;padding:44px 0 96px;font-size:.92rem}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-family:'Anton','Barlow Condensed','Arial Narrow',sans-serif;font-size:1.05rem;margin-bottom:10px}
+footer .logo{color:#fff;margin-bottom:10px}
+footer .previa{grid-column:1/-1;border-top:1px solid #2a2f38;padding-top:18px;font-size:.8rem;color:#8b919c;display:flex;flex-direction:column;gap:6px}
+footer .previa strong{color:#aab0bb;font-weight:700}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;background:#22c55e;color:#fff;border-radius:999px;display:flex;align-items:center;gap:10px;padding:14px 20px;font-family:'Anton','Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;box-shadow:0 12px 28px rgba(34,197,94,.45)}
+.fab svg{width:26px;height:26px}
+@media (max-width:980px){
+ .grid-cat{grid-template-columns:repeat(2,1fr)}.feats{grid-template-columns:1fr}
+ .hero .wrap{grid-template-columns:1fr;padding:52px 0 108px}.art{max-width:320px;order:-1}
+ .sobre,.rating,.info{grid-template-columns:1fr}nav{display:none}
+}
+@media (max-width:560px){
+ section{padding:56px 0}.grid-cat{gap:12px}.cat{padding:18px 14px}.cat .ic{width:52px;height:52px;font-size:1.6rem}.cat h3{font-size:1rem}.cat p{font-size:.84rem}
+ .nav .btn span{display:none}.nav .btn{padding:10px 14px}.logo{font-size:1.08rem}
+ footer .wrap{grid-template-columns:1fr}.fab span{display:none}.fab{padding:15px}
+ .final{border-radius:26px;padding:42px 18px}.card{padding:22px}.sobre-art{padding:18px}.hero-meta{gap:20px}
+ .em.e1{font-size:4rem}.em.e2{font-size:4.6rem}.em.e3{font-size:4.4rem}.em.e4{font-size:3.8rem}.em.e5{font-size:3rem}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a href="#topo" class="logo" aria-label="Brooklyn Barber Shop"><i aria-hidden="true">💈</i><span>Brooklyn Barber Shop</span></a>
+  <nav aria-label="Principal"><ul><li><a href="#produtos">Serviços</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#visite">Contato</a></li></ul></nav>
+  <a class="btn btn-wa" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4a10.400 10.400 0 0 1-1.600-5.500C5.500 9.800 10.200 5.200 16 5.200s10.500 4.600 10.500 10.300S21.800 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100.8.400 1.500.6 2 .8.8.300 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg><span>Chamar no WhatsApp</span></a>
+ </div>
+</header>
+<main id="topo">
+<section class="hero" style="padding:0">
+ <div class="wrap">
+  <div>
+   <div class="chip"><span class="st">★★★★★</span> 4,9 no Google · 57 avaliações</div>
+   <h1>Corte, barba e estilo no ponto certo.</h1>
+   <p class="lead">Na Brooklyn Barber Shop, em Jaraguá do Sul, você cuida do visual com atendimento de quem entende de barbearia. Agende pelo WhatsApp.</p>
+   <div class="cta"><a class="btn btn-wa" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4a10.400 10.400 0 0 1-1.600-5.500C5.500 9.800 10.200 5.200 16 5.200s10.500 4.600 10.500 10.300S21.800 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100.8.400 1.500.6 2 .8.8.300 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg>Falar pelo WhatsApp</a><a class="btn btn-ghost" href="#produtos">Ver serviços</a></div>
+   <div class="hero-meta"><div><strong>Nota 4,9</strong>avaliada pelos clientes no Google</div><div><strong>Ter a Sáb</strong>horários de atendimento</div></div>
+  </div>
+  <div class="art" aria-hidden="true"><div class="blob"></div><div class="em e1">💈</div><div class="em e2">✂️</div><div class="em e3">🧔</div><div class="em e4">🪒</div><div class="em e5">💇‍♂️</div></div>
+ </div>
+ <div class="wave"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40c120 40 240 50 360 30S600 0 720 10s240 60 360 60 240-40 360-50v70H0z" fill="#f5f1e8"/></svg></div>
+</section>
+
+<section id="produtos">
+ <div class="wrap">
+  <div class="head c"><span class="tag">Exemplos de serviços</span><h2 class="tit">Serviços</h2><p class="sub">Exemplos de serviços de uma barbearia. A tabela real de serviços e valores entra na versão definitiva.</p></div>
+  <div class="grid-cat"><article class="cat"><div class="ic">✂️</div><h3>Corte masculino</h3><p>Do clássico ao moderno, do seu jeito.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">🧔</div><h3>Barba</h3><p>Modelagem, alinhamento e cuidado com a barba.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">💈</div><h3>Corte + barba</h3><p>O combo completo para sair renovado.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">🪒</div><h3>Acabamento</h3><p>Pezinho e contornos bem definidos.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">🧴</div><h3>Hidratação e finalização</h3><p>Produtos para manter o visual por mais tempo.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">👦</div><h3>Corte infantil</h3><p>Atendimento paciente para os pequenos.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">✨</div><h3>Sobrancelha</h3><p>Design para completar o visual.</p><span class="ilus">Ilustrativo</span></article><article class="cat"><div class="ic">📅</div><h3>Agendamento</h3><p>Escolha o dia e o horário pelo WhatsApp.</p><span class="ilus">Ilustrativo</span></article></div>
+  <p class="aviso">Categorias e descrições de exemplo, para ilustrar a organização do site. Elas serão ajustadas junto com o responsável.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="head"><span class="tag">Praticidade</span><h2 class="tit">Tudo a um toque do seu celular</h2></div>
+  <div class="feats"><div class="feat"><b>📲</b><h3>Agende pelo WhatsApp</h3><p>Escolha dia e horário sem filas.</p></div><div class="feat"><b>🕐</b><h3>Horários de atendimento</h3><p>Veja abaixo quando a casa funciona.</p></div><div class="feat"><b>📍</b><h3>Fácil de chegar</h3><p>Endereço e mapa a um toque.</p></div></div>
+ </div>
+</section>
+
+<section id="sobre" style="padding-top:10px">
+ <div class="wrap sobre">
+  <div>
+   <span class="tag">Sobre</span>
+   <h2 class="tit">Conheça Brooklyn Barber Shop</h2>
+   <p class="sub">Brooklyn Barber Shop fica em Jaraguá do Sul e atende você com dedicação. Esta página reúne as informações públicas do negócio: endereço, telefone, horários e avaliações.</p>
+   <ul><li>Nota 4,9 de 5 no Google, com 57 avaliações</li><li>Atendimento: Ter a Sáb</li><li>Contato também pelo WhatsApp</li><li>Endereço e mapa a um toque</li></ul>
+  </div>
+  <div class="sobre-art"><div class="num"><strong>4,9★</strong><span>média no Google</span></div><div class="num"><strong>57</strong><span>avaliações de clientes</span></div><div class="num"><strong>5 dias</strong><span>de atendimento por semana</span></div><div class="num"><strong>SC</strong><span>Jaraguá do Sul</span></div></div>
+ </div>
+</section>
+
+<section id="avaliacoes">
+ <div class="wrap">
+  <div class="head c"><span class="tag">Quem conhece, recomenda</span><h2 class="tit">Avaliações no Google</h2></div>
+  <div class="rating">
+   <div class="nota"><div class="n">4,9</div><div class="estrelas" aria-label="4,9 de 5 estrelas">★★★★★</div><p>57 avaliações de clientes</p>
+    <div class="g"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.700-2 5-4.300 6.600v5.500h7c4.100-3.800 6.600-9.400 6.600-16.100z"/><path fill="#34A853" d="M24 46c5.900 0 10.900-2 14.500-5.300l-7-5.500c-2 1.300-4.500 2.100-7.500 2.100-5.700 0-10.600-3.900-12.300-9.100h-7.200v5.600C8.100 41.100 15.500 46 24 46z"/><path fill="#FBBC05" d="M11.700 28.200c-.4-1.300-.7-2.700-.7-4.200s.3-2.900.7-4.200v-5.600H4.500C3 17.100 2.100 20.400 2.100 24s.9 6.900 2.400 9.800l7.200-5.600z"/><path fill="#EA4335" d="M24 10.700c3.200 0 6.100 1.100 8.400 3.300l6.200-6.200C34.900 4.300 29.900 2 24 2 15.500 2 8.100 6.900 4.500 14.200l7.200 5.600c1.700-5.200 6.600-9.100 12.300-9.100z"/></svg>Avaliações no Google</div></div>
+   <div class="dep"><h3>Depoimentos de clientes entram aqui</h3><p>Com a autorização do responsável, trazemos para o site as avaliações reais deixadas no Google, para dar ainda mais confiança a quem ainda não conhece o negócio.</p><a class="btn btn-c" href="https://www.google.com/maps/search/?api=1&query=Brooklyn%20Barber%20Shop%20R.%20dos%20Imigrantes%2C%20304%20-%20sala%2004%2C%20Rau%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089254-430" target="_blank" rel="noopener">Ver avaliações no Google Maps</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="visite">
+ <div class="wrap">
+  <div class="head c"><span class="tag">Venha nos visitar</span><h2 class="tit">Horário e localização</h2></div>
+  <div class="info">
+   <div class="card"><h3>Horário de atendimento</h3><div id="status" class="aberto off">Confira o horário</div><ul class="horarios" id="horarios"><li data-d="1"><span>Segunda-feira</span><span>Fechado</span></li><li data-d="2"><span>Terça-feira</span><span>9h–12h · 13h30–20h</span></li><li data-d="3"><span>Quarta-feira</span><span>9h–12h · 13h30–20h</span></li><li data-d="4"><span>Quinta-feira</span><span>9h–12h · 13h30–20h</span></li><li data-d="5"><span>Sexta-feira</span><span>9h–12h · 13h30–20h</span></li><li data-d="6"><span>Sábado</span><span>9h–15h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
+   <div class="card"><h3>Onde estamos</h3><div class="mapa" aria-hidden="true"><div class="pin"></div></div>
+    <div class="contato"><div><b>📍</b><span>R. dos Imigrantes, 304 - sala 04, Rau, Jaraguá do Sul - SC, 89254-430</span></div><div><b>📞</b><span>(47) 99699-4424</span></div></div>
+    <a class="btn btn-c" href="https://www.google.com/maps/search/?api=1&query=Brooklyn%20Barber%20Shop%20R.%20dos%20Imigrantes%2C%20304%20-%20sala%2004%2C%20Rau%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089254-430" target="_blank" rel="noopener">Como chegar</a></div>
+  </div>
+  <div class="final"><h2>Bora marcar o seu horário?</h2><p>Chame no WhatsApp e garanta o seu dia e horário.</p><a class="btn btn-wa" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4a10.400 10.400 0 0 1-1.600-5.500C5.500 9.800 10.200 5.200 16 5.200s10.500 4.600 10.500 10.300S21.800 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100.8.400 1.500.6 2 .8.8.300 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg>Chamar no WhatsApp</a></div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div><div class="logo"><i aria-hidden="true">💈</i>Brooklyn Barber Shop</div><p>Barbearia em Jaraguá do Sul – SC.</p></div>
+  <div><h4>Navegue</h4><p><a href="#produtos">Serviços</a><br><a href="#sobre">Sobre</a><br><a href="#avaliacoes">Avaliações</a><br><a href="#visite">Contato</a></p></div>
+  <div><h4>Contato</h4><p>(47) 99699-4424<br>R. dos Imigrantes, 304 - sala 04, Rau, Jaraguá do Sul - SC, 89254-430</p></div>
+  <div class="previa"><strong>Prévia de site — proposta</strong><span>Esta é uma prévia de site criada como proposta, a partir de informações públicas (perfil no Google). Produtos, serviços e ilustrações são exemplos e não representam o negócio real. Não é o site oficial e ainda não foi aprovada pelo responsável.</span></div>
+ </div>
+</footer>
+<a class="fab" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4a10.400 10.400 0 0 1-1.600-5.500C5.500 9.800 10.200 5.200 16 5.200s10.500 4.600 10.500 10.300S21.800 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100.8.400 1.500.6 2 .8.8.300 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg><span>WhatsApp</span></a>
+<script>
+(function(){
+ var H={"0": [], "1": [], "2": [[540, 720], [810, 1200]], "3": [[540, 720], [810, 1200]], "4": [[540, 720], [810, 1200]], "5": [[540, 720], [810, 1200]], "6": [[540, 900]]};
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ var g=function(t){return p.find(function(x){return x.type===t}).value};
+ var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+ var d=map[g('weekday')],m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
+ var on=(H[d]||[]).some(function(r){return m>=r[0]&&m<r[1]});
+ var s=document.getElementById('status');s.textContent=on?'Aberto agora':'Fechado agora';s.className='aberto '+(on?'on':'off');
+ var li=document.querySelector('#horarios li[data-d="'+d+'"]');if(li)li.classList.add('hoje');
+})();
+</script>
+</body>
+</html>
