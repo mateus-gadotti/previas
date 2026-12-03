@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LS Car Mecânica e Auto Center | Oficina mecânica em Jaraguá do Sul</title>
+<meta name="description" content="LS Car Mecânica e Auto Center, oficina mecânica em Jaraguá do Sul. Nota 4,9 no Google. Fale pelo WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#E9ECF0">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--disp:"Barlow Condensed",Impact,sans-serif;--body:"Barlow",system-ui,sans-serif;--dw:800;--dls:0;--dcase:uppercase;--ink:#20242A;--paper:#F4F5F7;--hero-bg:#E9ECF0;--acc:#20242A;--acc-d:#0F1215;--ped-bg:#20242A;--av-bg:#F2C230;--av-ink:#20242A;--line:#CDD2D9;--k1:#F2C230;--k2:#DDE3EA;--k3:#FFFFFF;--k4:#E4E8EE;--k5:#FBE7A6;--onde-bg:#E9ECF0;--foot-bg:#20242A;--foot-ink:#C9CED6;--cr:6px;--fr:8px;--br:8px;--chr:6px;--pill-bg:#fff;--ic-a:#F2C230;--h1lh:.92;--h1:clamp(2.9rem,12.4vw,6.6rem);--h1d:clamp(3.2rem,5.6vw,5.6rem)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth;overscroll-behavior-y:none}
+body{font-family:var(--body);font-size:1.0625rem;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button,a,label{touch-action:manipulation}
+h1,h2,h3{font-family:var(--disp);font-weight:var(--dw,400);letter-spacing:var(--dls,-.02em);text-transform:var(--dcase,none)}
+.wrap{width:min(1180px,100% - 2*var(--gut));margin-inline:auto}
+:root{--gut:clamp(20px,5.5vw,48px);--out:cubic-bezier(.22,1,.36,1);--wa:#0F8A4B}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.on-dark :focus-visible,.hero.escuro :focus-visible{outline-color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--br,999px);border:0;font:700 1rem/1 var(--body);text-decoration:none;cursor:pointer;user-select:none;-webkit-user-select:none;transition:transform .12s ease-out,background-color .15s,color .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-acc{background:var(--acc);color:var(--acc-ink,#fff)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:transparent;color:var(--hero-ink,var(--ink));box-shadow:inset 0 0 0 2px currentColor}
+@media (hover:hover) and (pointer:fine){
+  .btn-acc:hover{background:var(--acc-d)}
+  .btn-wa:hover{background:#0B7040}
+  .btn-line:hover{background:var(--hero-ink,var(--ink));color:var(--hero-bg)}
+  .link:hover{color:var(--acc)}
+}
+.hero{background:var(--hero-bg);color:var(--hero-ink,var(--ink));padding-bottom:clamp(40px,8vw,96px);position:relative;overflow:hidden}
+.marca{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 0;position:relative;z-index:2}
+.marca b{font:var(--dw,400) 1.4rem/1.1 var(--disp);letter-spacing:var(--dls,-.01em);text-transform:var(--dcase,none)}
+.marca a{font-weight:700;font-size:.95rem;padding:12px 0 12px 12px;text-underline-offset:4px;flex:none}
+.hero .g{display:grid;gap:30px;padding-top:clamp(22px,5vw,56px);position:relative;z-index:2}
+h1{font-size:var(--h1,clamp(2.5rem,10.4vw,5.8rem));line-height:var(--h1lh,.98)}
+h1 span{display:block;animation:subir .8s var(--out) both}
+h1 span:nth-child(1){animation-delay:.35s}
+h1 span:nth-child(2){animation-delay:.47s}
+h1 span:nth-child(3){animation-delay:.55s}
+.lead{max-width:31em;margin-top:18px;font-size:1.125rem;animation:subir .8s var(--out) .6s both}
+.estado{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:9px 16px 9px 14px;border-radius:999px;background:var(--pill-bg,#fff);color:var(--pill-ink,var(--ink));font-weight:700;font-size:.95rem;animation:subir .8s var(--out) .7s both}
+.estado[hidden]{display:none}
+.estado::before{content:"";width:10px;height:10px;border-radius:50%;background:#B8A0A6;flex:none}
+.estado.aberta::before{background:#1C9B57;box-shadow:0 0 0 4px rgba(28,155,87,.18)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;animation:subir .8s var(--out) .8s both}
+.nota-linha{margin-top:18px;font-size:.95rem;opacity:.82;animation:subir .8s var(--out) .9s both}
+@keyframes subir{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.arte{position:relative;max-width:460px;width:100%;justify-self:center}
+.arte svg{display:block;width:100%;height:auto;overflow:visible}
+.arte small{display:block;text-align:center;margin-top:10px;font-size:.82rem;opacity:.7}
+.it{animation:pousar .7s var(--out) both}
+@keyframes pousar{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+@media (min-width:900px){
+  .hero .g{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}
+  h1{font-size:var(--h1d,clamp(2.8rem,4.7vw,4.5rem))}
+  .arte{max-width:520px}
+  .marca b{font-size:1.65rem}
+}
+.sec{padding-block:clamp(60px,12vw,120px)}
+h2{font-size:var(--h2,clamp(2.1rem,8vw,3.6rem));line-height:1.04}
+.sub{max-width:34em;margin-top:14px;opacity:.8}
+#vitrine{background:var(--paper)}
+.vit-topo{margin-bottom:clamp(26px,5vw,48px)}
+.trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-padding-inline:var(--gut);padding-bottom:6px}
+.trilho::-webkit-scrollbar{display:none}
+.cx{flex:0 0 78%;max-width:340px;scroll-snap-align:start;border-radius:var(--cr,28px);padding:22px 20px 20px;display:flex;flex-direction:column;position:relative;min-height:380px;color:var(--card-ink,var(--ink));background:var(--k1)}
+.cx:nth-child(2){background:var(--k2)}.cx:nth-child(3){background:var(--k3)}.cx:nth-child(4){background:var(--k4)}.cx:nth-child(5){background:var(--k5)}
+.cx .ic{flex:1;display:grid;place-items:center;min-height:170px;margin:0 0 8px}
+.cx .ic svg{width:160px;height:160px}
+.cx h3{font-size:1.65rem;line-height:1.05;margin-top:auto}
+.cx p{margin-top:8px;font-size:.98rem;line-height:1.45}
+.cx .ilus{position:absolute;top:16px;left:16px;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.78);color:#2a2a2a}
+.cx .link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:700;font-size:.95rem;text-underline-offset:4px}
+@media (min-width:900px){
+  .trilho{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;overflow:visible;margin-inline:0;padding-inline:0}
+  .cx{flex:none;max-width:none;min-height:340px}
+  .cx:nth-child(1){grid-column:span 5;grid-row:span 2}
+  .cx:nth-child(1) .ic svg{width:300px;height:300px}
+  .cx:nth-child(1) h3{font-size:2.3rem}
+  .cx .ic svg{width:190px;height:190px}
+  .cx:nth-child(2){grid-column:span 4}.cx:nth-child(3){grid-column:span 3}.cx:nth-child(4){grid-column:span 4}.cx:nth-child(5){grid-column:span 3}
+  .trilho.q4 .cx:nth-child(1){grid-row:span 2}.trilho.q4 .cx:nth-child(2){grid-column:span 7}.trilho.q4 .cx:nth-child(3){grid-column:span 3}.trilho.q4 .cx:nth-child(4){grid-column:span 4}
+}
+#pedido{background:var(--ped-bg);color:var(--ped-ink,#fff)}
+#pedido .sub{opacity:.92}
+.enc{display:grid;gap:30px;align-items:start}
+.form{background:#fff;color:#22181c;border-radius:var(--fr,28px);padding:clamp(20px,4vw,34px);display:grid;gap:22px}
+fieldset{border:0;min-width:0}
+legend,.lb{display:block;font-weight:700;font-size:1rem;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:var(--chr,999px);box-shadow:inset 0 0 0 2px var(--line);font-weight:500;transition:background-color .12s,color .12s,transform .12s ease-out}
+.chips input:checked+span{background:var(--chip-on,#22181c);color:#fff;box-shadow:none}
+.chips label:active span{transform:scale(.96)}
+.chips input:focus-visible+span{outline:3px solid var(--acc);outline-offset:3px}
+.dois{display:grid;gap:18px}
+select,input[type=date],input[type=text]{width:100%;min-height:50px;padding:0 14px;border-radius:14px;border:2px solid var(--line);background:#fff;font:500 16px/1.2 var(--body);color:#22181c;appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,#22181c 50%),linear-gradient(135deg,#22181c 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.form .nota{font-size:.88rem;opacity:.72;margin-top:-6px}
+.form .btn{width:100%}
+@media (min-width:900px){.enc{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}.dois{grid-template-columns:1fr 1fr}}
+#avaliacoes{background:var(--av-bg);color:var(--av-ink)}
+.av{display:grid;gap:34px;align-items:center}
+.grande{font:var(--dw,400) clamp(6.5rem,32vw,13rem)/.85 var(--disp);letter-spacing:-.05em}
+.estrelas{display:block;margin-top:14px;width:158px;height:28px}
+.caixa{margin-top:22px;background:rgba(255,255,255,.6);border-radius:22px;padding:20px 20px 12px}
+.caixa p{font-size:.98rem}
+.caixa .link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+@media (min-width:900px){.av{grid-template-columns:auto 1fr;gap:80px}}
+.vis{display:grid;gap:18px;margin-top:clamp(26px,5vw,44px)}
+.card{border-radius:var(--cr,28px);padding:clamp(20px,4vw,32px)}
+.horas{background:#fff;box-shadow:inset 0 0 0 2px var(--line)}
+.horas h3,.onde h3{font-size:1.7rem;margin-bottom:14px}
+.horas ul{list-style:none}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;font-weight:500}
+.horas li.hoje{background:var(--acc);color:var(--acc-ink,#fff);font-weight:700}
+.horas .cons{font-size:1.05rem}
+.onde{background:var(--onde-bg)}
+.onde address{font-style:normal;font-size:1.1rem}
+.onde .tels{margin-top:14px;display:grid;gap:2px}
+.onde .tels a{display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px;font-weight:500}
+.onde .acoes{animation:none;margin-top:18px}
+@media (min-width:900px){.vis{grid-template-columns:1fr 1fr}}
+footer{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 calc(110px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:grid;gap:18px}
+footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
+.previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
+.previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
+.fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.fab:active{transform:scale(.96)}
+.fab svg{width:26px;height:26px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#22181c;color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;font-size:.95rem;z-index:40;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important}
+  .fab{transform:none;transition:opacity .15s}
+}
+
+.faixa{height:16px;background:repeating-linear-gradient(-45deg,var(--ic-a) 0 16px,#20242A 16px 32px)}
+.cx{border:3px solid #20242A}
+.carro{animation:carro 1.2s cubic-bezier(.2,.8,.2,1) .7s both}@keyframes carro{from{transform:translateX(-120px);opacity:0}to{transform:none;opacity:1}}
+.porta rect{fill:#D3D8DF}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.3S21.8 25.9 16 25.9zm5.8-7.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></symbol><symbol id="i-chave" viewBox="0 0 120 120"><g transform="rotate(45 60 60)"><rect x="54" y="26" width="12" height="78" rx="6" fill="#9AA4AF"/><path d="M60 4a18 18 0 0 0-18 18c0 10 8 16 18 16s18-6 18-16A18 18 0 0 0 60 4Zm-6 6h12v14H54Z" fill="#B7C0C9" fill-rule="evenodd"/></g><g transform="rotate(-45 60 60)"><rect x="56" y="10" width="8" height="54" fill="#C7CED6"/><rect x="51" y="60" width="18" height="46" rx="7" style="fill:var(--ic-a,#F2C230)"/><path d="M56 70v26M64 70v26" stroke="#000" stroke-opacity=".2" stroke-width="2"/></g></symbol><symbol id="i-oleo" viewBox="0 0 120 120"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#000" opacity=".12"/><path d="M30 46h44l12 14v46H30Z" style="fill:var(--ic-a,#F2C230)"/><rect x="44" y="30" width="18" height="16" rx="3" fill="#2B2F36"/><path d="M86 60h10l8-8" stroke="#2B2F36" stroke-width="6" stroke-linecap="round" fill="none"/><rect x="38" y="64" width="40" height="26" rx="3" fill="#2B2F36"/><path d="M58 70c-5 7-7 10-7 13a7 7 0 0 0 14 0c0-3-2-6-7-13Z" style="fill:var(--ic-a,#F2C230)"/></symbol><symbol id="i-freio" viewBox="0 0 120 120"><circle cx="56" cy="62" r="42" fill="#B7C0C9"/><circle cx="56" cy="62" r="34" fill="#C7CED6"/><circle cx="56" cy="62" r="14" fill="#7B8591"/><g fill="#9AA4AF"><circle cx="56" cy="38" r="3.5"/><circle cx="56" cy="86" r="3.5"/><circle cx="32" cy="62" r="3.5"/><circle cx="80" cy="62" r="3.5"/></g><path d="M86 30c16 10 22 34 12 52l-16-8c6-12 4-26-6-34Z" style="fill:var(--ic-a,#C8102E)"/></symbol><symbol id="i-pneu" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#2B2F36"/><circle cx="60" cy="60" r="28" fill="#C7CED6"/><circle cx="60" cy="60" r="8" fill="#7B8591"/><g stroke="#9AA4AF" stroke-width="5"><path d="M60 34v18M60 68v18M34 60h18M68 60h18"/></g><g stroke="#3C424B" stroke-width="5"><path d="M60 12v8M60 100v8M12 60h8M100 60h8M26 26l6 6M88 88l6 6M94 26l-6 6M26 94l6-6"/></g></symbol><symbol id="i-bateria" viewBox="0 0 120 120"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#000" opacity=".12"/><rect x="16" y="40" width="88" height="62" rx="8" fill="#2B2F36"/><rect x="16" y="40" width="88" height="14" rx="6" style="fill:var(--ic-a,#F2C230)"/><rect x="28" y="30" width="14" height="12" rx="2" fill="#9AA4AF"/><rect x="78" y="30" width="14" height="12" rx="2" fill="#9AA4AF"/><path d="M58 62l-10 18h10l-4 14 14-20H58l4-12Z" style="fill:var(--ic-a,#F2C230)"/></symbol></defs></svg>
+<header class="hero ">
+ <div class="faixa" aria-hidden="true"></div>
+ <div class="wrap marca"><b>LS Car Mecânica e Auto Center</b><a href="#visite">Horários</a></div>
+ <div class="wrap g">
+  <div class="txt">
+   <h1><span>Revisão, freio</span><span>e troca de óleo.</span></h1>
+   <p class="lead">A LS Car Mecânica e Auto Center fica na Rua Heinrich August Lessmann, no bairro Centenário, em Jaraguá do Sul. Peça um orçamento pelo WhatsApp.</p>
+   <div class="estado" id="estado">Confira os horários</div>
+   <div class="acoes">
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
+    <a class="btn btn-line" href="#vitrine">Ver serviços</a>
+   </div>
+   <p class="nota-linha">Nota 4,9 no Google, com 90 avaliações.</p>
+  </div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 310"><rect x="10" y="10" width="340" height="280" rx="6" fill="#C9CFD7"/><g class="porta"><rect x="20" y="20" width="320" height="16" rx="2"/><rect x="20" y="42" width="320" height="16" rx="2"/><rect x="20" y="64" width="320" height="16" rx="2"/><rect x="20" y="86" width="320" height="16" rx="2"/><rect x="20" y="108" width="320" height="16" rx="2"/><rect x="20" y="130" width="320" height="16" rx="2"/><rect x="20" y="152" width="320" height="16" rx="2"/><rect x="20" y="174" width="320" height="16" rx="2"/></g><rect x="10" y="286" width="340" height="14" fill="#20242A"/><g class="carro"><path d="M30 250c0-22 14-30 30-34l40-30c10-8 22-12 40-12h70c20 0 32 6 44 18l26 26c20 2 40 10 40 32v14H30Z" style="fill:var(--ic-a)"/><path d="M110 196c8-6 18-10 32-10h28v34h-86Z" fill="#CFE3F5"/><path d="M182 186h28c14 0 22 4 30 12l20 22h-78Z" fill="#CFE3F5"/><rect x="30" y="252" width="300" height="12" rx="4" fill="#2B2F36"/><circle cx="100" cy="266" r="26" fill="#2B2F36"/><circle cx="100" cy="266" r="11" fill="#C7CED6"/><circle cx="270" cy="266" r="26" fill="#2B2F36"/><circle cx="270" cy="266" r="11" fill="#C7CED6"/><rect x="300" y="226" width="22" height="10" rx="3" fill="#FFE7A8"/></g><g class="it" style="animation-delay:1.5s"><use href="#i-chave" x="250" y="24" width="90" height="90"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+ </div>
+</header>
+<main>
+<section class="sec" id="vitrine">
+ <div class="wrap">
+  <div class="vit-topo"><h2>Serviços</h2><p class="sub">Exemplos do que uma oficina mecânica costuma fazer. As imagens são ilustrações. Os serviços reais entram aqui na versão final.</p></div>
+  <div class="trilho " tabindex="0" role="group" aria-label="Serviços, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-chave"/></svg></div><h3>Mecânica geral</h3><p>Diagnóstico e conserto do dia a dia.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20mec%C3%A2nica%20geral." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-oleo"/></svg></div><h3>Troca de óleo</h3><p>Óleo e filtros na quilometragem certa.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20troca%20de%20%C3%B3leo." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-freio"/></svg></div><h3>Freios</h3><p>Pastilha, disco e fluido.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20freios." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-pneu"/></svg></div><h3>Suspensão</h3><p>Amortecedor, barulho e direção puxando.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20suspens%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-bateria"/></svg></div><h3>Elétrica e bateria</h3><p>Carro que não pega, luz no painel.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20parte%20el%C3%A9trica." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+ </div>
+</section>
+<section class="sec on-dark" id="pedido">
+ <div class="wrap enc">
+  <div><h2>Peça um orçamento</h2><p class="sub">Escolha o serviço e diga qual é o carro. A mensagem sai pronta para o WhatsApp da oficina e você pode editar antes de enviar.</p></div>
+  <form class="form" id="form" onsubmit="return false">
+   <fieldset><legend>Qual serviço?</legend><div class="chips"><label><input type="radio" name="o" value="uma revisão" checked><span>Revisão</span></label><label><input type="radio" name="o" value="troca de óleo"><span>Troca de óleo</span></label><label><input type="radio" name="o" value="freios"><span>Freios</span></label><label><input type="radio" name="o" value="suspensão"><span>Suspensão</span></label><label><input type="radio" name="o" value="parte elétrica"><span>Elétrica</span></label><label><input type="radio" name="o" value="um serviço"><span>Outro</span></label></div></fieldset><div class="dois"><div><label class="lb" for="t">Qual é o carro?</label><input type="text" id="t" placeholder="Ex.: Onix 2019" autocomplete="off" enterkeyhint="done"></div><div><label class="lb" for="s1">Quando pode trazer?</label><select id="s1"><option value="">Ainda não sei</option><option value="de manhã">De manhã</option><option value="à tarde">À tarde</option><option value="esta semana">Esta semana</option></select></div></div>
+   <a class="btn btn-wa" id="enviar" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
+   <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
+  </form>
+ </div>
+</section>
+<section class="sec" id="avaliacoes">
+ <div class="wrap av">
+  <div>
+   <div class="grande" aria-label="Nota 4,9 de 5">4,9</div>
+   <svg class="estrelas" viewBox="0 0 158 28" role="img" aria-label="4,9 de 5 estrelas">
+    <defs><clipPath id="est"><rect width="145.0" height="28"/></clipPath><path id="e1" d="M14 1.5l3.9 8 8.8 1.2-6.4 6.2 1.6 8.7L14 21.3l-7.9 4.3 1.6-8.7L1.3 10.7l8.8-1.2z"/></defs>
+    <g style="fill:var(--star-off,#E2D7B5)"><use href="#e1"/><use href="#e1" x="30"/><use href="#e1" x="60"/><use href="#e1" x="90"/><use href="#e1" x="120"/></g>
+    <g fill="#E8A417" clip-path="url(#est)"><use href="#e1"/><use href="#e1" x="30"/><use href="#e1" x="60"/><use href="#e1" x="90"/><use href="#e1" x="120"/></g>
+   </svg>
+  </div>
+  <div>
+   <h2>90 avaliações no Google</h2>
+   <p class="sub" style="opacity:1">A nota média da LS Car Mecânica e Auto Center no Google é 4,9.</p>
+   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20R.%20Heinrich%20August%20Lessmann%2C%20367%20-%20Centen%C3%A1rio%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089256-600" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+  </div>
+ </div>
+</section>
+<section class="sec" id="visite">
+ <div class="wrap">
+  <h2>Onde fica a oficina</h2>
+  <div class="vis">
+   <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>7h30 às 18h</span></li><li data-d="2"><span>Terça</span><span>7h30 às 18h</span></li><li data-d="3"><span>Quarta</span><span>7h30 às 18h</span></li><li data-d="4"><span>Quinta</span><span>7h30 às 18h</span></li><li data-d="5"><span>Sexta</span><span>7h30 às 18h</span></li><li data-d="6"><span>Sábado</span><span>Fechado</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
+   <div class="card onde"><h3>Onde fica</h3><address>R. Heinrich August Lessmann, 367, Centenário<br>Jaraguá do Sul, SC, 89256-600</address><div class="tels"><a href="https://wa.me/5547992541077" target="_blank" rel="noopener">(47) 99254-1077, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20R.%20Heinrich%20August%20Lessmann%2C%20367%20-%20Centen%C3%A1rio%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089256-600" target="_blank" rel="noopener">Como chegar</a></div></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <b>LS Car Mecânica e Auto Center</b>
+  <p>Oficina mecânica em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da LS Car Mecânica e Auto Center no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+ </div>
+</footer>
+<a class="fab" id="fab" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Orçamento</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var H={"0": [], "1": [[450, 1080]], "2": [[450, 1080]], "3": [[450, 1080]], "4": [[450, 1080]], "5": [[450, 1080]], "6": []}, CFG={"wa": "https://wa.me/5547992541077", "copy": false, "base": "Olá! Vi o site da LS Car Mecânica e Auto Center e queria um orçamento de {o}", "extra": [["t", " para o meu {v}"], ["s1", ". Posso levar {v}"]], "fim": ". Obrigado!", "ab": "Aberta", "fe": "Fechada", "dias": ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"]}, TZ='America/Sao_Paulo', WD={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+  function agora(){var o={};new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return {d:WD[o.weekday],m:+o.hour*60+ +o.minute,iso:o.year+'-'+o.month+'-'+o.day}}
+  function hm(x){var h=Math.floor(x/60),m=x%60;return h+'h'+(m?('0'+m).slice(-2):'')}
+  var n=agora();
+  if(H){
+    var el=document.getElementById('estado'),hoje=H[n.d]||[],ab=null,i,k;
+    for(i=0;i<hoje.length;i++)if(n.m>=hoje[i][0]&&n.m<hoje[i][1])ab=hoje[i];
+    if(ab){el.textContent=CFG.ab+' agora, fecha às '+hm(ab[1]);el.className='estado aberta'}
+    else{var prox=null;for(i=0;i<hoje.length;i++)if(hoje[i][0]>n.m){prox='hoje às '+hm(hoje[i][0]);break}
+      if(!prox)for(k=1;k<=7;k++){var dd=H[(n.d+k)%7];if(dd&&dd.length){prox=(k===1?'amanhã':CFG.dias[(n.d+k)%7])+' às '+hm(dd[0][0]);break}}
+      el.textContent=CFG.fe+' agora'+(prox?', abre '+prox:'');}
+    var li=document.querySelector('#horas li[data-d="'+n.d+'"]');if(li)li.classList.add('hoje');
+  }
+  var form=document.getElementById('form'),btn=document.getElementById('enviar'),dt=form.querySelector('input[type=date]');
+  if(dt)dt.min=n.iso;
+  function monta(){
+    var t=CFG.base,c=form.querySelector('input[name=o]:checked');
+    t=t.replace('{o}',c?c.value:'');
+    CFG.extra.forEach(function(x){var e=document.getElementById(x[0]);if(!e||!e.value.trim())return;var v=e.value.trim();if(e.type==='date'){var p=v.split('-');v=p[2]+'/'+p[1]}t+=x[1].replace('{v}',v)});
+    t+=CFG.fim;
+    if(CFG.copy){btn.dataset.msg=t;btn.href=CFG.wa}else btn.href=CFG.wa+'?text='+encodeURIComponent(t);
+  }
+  form.addEventListener('change',monta);form.addEventListener('input',monta);monta();
+  var toast=document.getElementById('toast');
+  function aviso(s){toast.textContent=s;toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},3200)}
+  document.querySelectorAll('[data-msg]').forEach(function(a){a.addEventListener('click',function(){var m=a.dataset.msg;if(m&&navigator.clipboard){navigator.clipboard.writeText(m).then(function(){aviso('Mensagem copiada. É só colar no WhatsApp.')},function(){})}})});
+  var fab=document.getElementById('fab'),cta=document.getElementById('cta-topo');
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){fab.classList.toggle('on',!e[0].isIntersecting)}).observe(cta);else fab.classList.add('on');
+})();
+</script>
+</body>
+</html>
