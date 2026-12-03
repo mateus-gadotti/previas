@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lu Beauty Salon | Salão de beleza em Jaraguá do Sul</title>
+<meta name="description" content="Lu Beauty Salon, salão de beleza em Jaraguá do Sul. Nota 4,8 no Google. Fale pelo WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F6E3DC">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--disp:"Italiana",Didot,serif;--body:"Jost",system-ui,sans-serif;--dls:.0em;--ink:#3B1726;--paper:#FDF8F6;--hero-bg:#F6E3DC;--acc:#6D2E46;--acc-d:#521F33;--ped-bg:#6D2E46;--av-bg:#EBD3C5;--av-ink:#3B1726;--line:#EBD3CC;--k1:#F4D6CC;--k2:#E9D8EC;--k3:#F7E7C9;--k4:#E2EBE4;--k5:#F9DDE3;--onde-bg:#F6E3DC;--foot-bg:#3B1726;--foot-ink:#EAD2DA;--cr:999px 999px 30px 30px;--pill-bg:#fff;--ic-a:#6D2E46;--h1lh:1.02;--h1:clamp(2.6rem,11vw,6rem)}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth;overscroll-behavior-y:none}
+body{font-family:var(--body);font-size:1.0625rem;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button,a,label{touch-action:manipulation}
+h1,h2,h3{font-family:var(--disp);font-weight:var(--dw,400);letter-spacing:var(--dls,-.02em);text-transform:var(--dcase,none)}
+.wrap{width:min(1180px,100% - 2*var(--gut));margin-inline:auto}
+:root{--gut:clamp(20px,5.5vw,48px);--out:cubic-bezier(.22,1,.36,1);--wa:#0F8A4B}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.on-dark :focus-visible,.hero.escuro :focus-visible{outline-color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--br,999px);border:0;font:700 1rem/1 var(--body);text-decoration:none;cursor:pointer;user-select:none;-webkit-user-select:none;transition:transform .12s ease-out,background-color .15s,color .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-acc{background:var(--acc);color:var(--acc-ink,#fff)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:transparent;color:var(--hero-ink,var(--ink));box-shadow:inset 0 0 0 2px currentColor}
+@media (hover:hover) and (pointer:fine){
+  .btn-acc:hover{background:var(--acc-d)}
+  .btn-wa:hover{background:#0B7040}
+  .btn-line:hover{background:var(--hero-ink,var(--ink));color:var(--hero-bg)}
+  .link:hover{color:var(--acc)}
+}
+.hero{background:var(--hero-bg);color:var(--hero-ink,var(--ink));padding-bottom:clamp(40px,8vw,96px);position:relative;overflow:hidden}
+.marca{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 0;position:relative;z-index:2}
+.marca b{font:var(--dw,400) 1.4rem/1.1 var(--disp);letter-spacing:var(--dls,-.01em);text-transform:var(--dcase,none)}
+.marca a{font-weight:700;font-size:.95rem;padding:12px 0 12px 12px;text-underline-offset:4px;flex:none}
+.hero .g{display:grid;gap:30px;padding-top:clamp(22px,5vw,56px);position:relative;z-index:2}
+h1{font-size:var(--h1,clamp(2.5rem,10.4vw,5.8rem));line-height:var(--h1lh,.98)}
+h1 span{display:block;animation:subir .8s var(--out) both}
+h1 span:nth-child(1){animation-delay:.35s}
+h1 span:nth-child(2){animation-delay:.47s}
+h1 span:nth-child(3){animation-delay:.55s}
+.lead{max-width:31em;margin-top:18px;font-size:1.125rem;animation:subir .8s var(--out) .6s both}
+.estado{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:9px 16px 9px 14px;border-radius:999px;background:var(--pill-bg,#fff);color:var(--pill-ink,var(--ink));font-weight:700;font-size:.95rem;animation:subir .8s var(--out) .7s both}
+.estado[hidden]{display:none}
+.estado::before{content:"";width:10px;height:10px;border-radius:50%;background:#B8A0A6;flex:none}
+.estado.aberta::before{background:#1C9B57;box-shadow:0 0 0 4px rgba(28,155,87,.18)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;animation:subir .8s var(--out) .8s both}
+.nota-linha{margin-top:18px;font-size:.95rem;opacity:.82;animation:subir .8s var(--out) .9s both}
+@keyframes subir{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.arte{position:relative;max-width:460px;width:100%;justify-self:center}
+.arte svg{display:block;width:100%;height:auto;overflow:visible}
+.arte small{display:block;text-align:center;margin-top:10px;font-size:.82rem;opacity:.7}
+.it{animation:pousar .7s var(--out) both}
+@keyframes pousar{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+@media (min-width:900px){
+  .hero .g{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}
+  h1{font-size:var(--h1d,clamp(2.8rem,4.7vw,4.5rem))}
+  .arte{max-width:520px}
+  .marca b{font-size:1.65rem}
+}
+.sec{padding-block:clamp(60px,12vw,120px)}
+h2{font-size:var(--h2,clamp(2.1rem,8vw,3.6rem));line-height:1.04}
+.sub{max-width:34em;margin-top:14px;opacity:.8}
+#vitrine{background:var(--paper)}
+.vit-topo{margin-bottom:clamp(26px,5vw,48px)}
+.trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-padding-inline:var(--gut);padding-bottom:6px}
+.trilho::-webkit-scrollbar{display:none}
+.cx{flex:0 0 78%;max-width:340px;scroll-snap-align:start;border-radius:var(--cr,28px);padding:22px 20px 20px;display:flex;flex-direction:column;position:relative;min-height:380px;color:var(--card-ink,var(--ink));background:var(--k1)}
+.cx:nth-child(2){background:var(--k2)}.cx:nth-child(3){background:var(--k3)}.cx:nth-child(4){background:var(--k4)}.cx:nth-child(5){background:var(--k5)}
+.cx .ic{flex:1;display:grid;place-items:center;min-height:170px;margin:0 0 8px}
+.cx .ic svg{width:160px;height:160px}
+.cx h3{font-size:1.65rem;line-height:1.05;margin-top:auto}
+.cx p{margin-top:8px;font-size:.98rem;line-height:1.45}
+.cx .ilus{position:absolute;top:16px;left:16px;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.78);color:#2a2a2a}
+.cx .link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:700;font-size:.95rem;text-underline-offset:4px}
+@media (min-width:900px){
+  .trilho{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;overflow:visible;margin-inline:0;padding-inline:0}
+  .cx{flex:none;max-width:none;min-height:340px}
+  .cx:nth-child(1){grid-column:span 5;grid-row:span 2}
+  .cx:nth-child(1) .ic svg{width:300px;height:300px}
+  .cx:nth-child(1) h3{font-size:2.3rem}
+  .cx .ic svg{width:190px;height:190px}
+  .cx:nth-child(2){grid-column:span 4}.cx:nth-child(3){grid-column:span 3}.cx:nth-child(4){grid-column:span 4}.cx:nth-child(5){grid-column:span 3}
+  .trilho.q4 .cx:nth-child(1){grid-row:span 2}.trilho.q4 .cx:nth-child(2){grid-column:span 7}.trilho.q4 .cx:nth-child(3){grid-column:span 3}.trilho.q4 .cx:nth-child(4){grid-column:span 4}
+}
+#pedido{background:var(--ped-bg);color:var(--ped-ink,#fff)}
+#pedido .sub{opacity:.92}
+.enc{display:grid;gap:30px;align-items:start}
+.form{background:#fff;color:#22181c;border-radius:var(--fr,28px);padding:clamp(20px,4vw,34px);display:grid;gap:22px}
+fieldset{border:0;min-width:0}
+legend,.lb{display:block;font-weight:700;font-size:1rem;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:var(--chr,999px);box-shadow:inset 0 0 0 2px var(--line);font-weight:500;transition:background-color .12s,color .12s,transform .12s ease-out}
+.chips input:checked+span{background:var(--chip-on,#22181c);color:#fff;box-shadow:none}
+.chips label:active span{transform:scale(.96)}
+.chips input:focus-visible+span{outline:3px solid var(--acc);outline-offset:3px}
+.dois{display:grid;gap:18px}
+select,input[type=date],input[type=text]{width:100%;min-height:50px;padding:0 14px;border-radius:14px;border:2px solid var(--line);background:#fff;font:500 16px/1.2 var(--body);color:#22181c;appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,#22181c 50%),linear-gradient(135deg,#22181c 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.form .nota{font-size:.88rem;opacity:.72;margin-top:-6px}
+.form .btn{width:100%}
+@media (min-width:900px){.enc{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}.dois{grid-template-columns:1fr 1fr}}
+#avaliacoes{background:var(--av-bg);color:var(--av-ink)}
+.av{display:grid;gap:34px;align-items:center}
+.grande{font:var(--dw,400) clamp(6.5rem,32vw,13rem)/.85 var(--disp);letter-spacing:-.05em}
+.estrelas{display:block;margin-top:14px;width:158px;height:28px}
+.caixa{margin-top:22px;background:rgba(255,255,255,.6);border-radius:22px;padding:20px 20px 12px}
+.caixa p{font-size:.98rem}
+.caixa .link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+@media (min-width:900px){.av{grid-template-columns:auto 1fr;gap:80px}}
+.vis{display:grid;gap:18px;margin-top:clamp(26px,5vw,44px)}
+.card{border-radius:var(--cr,28px);padding:clamp(20px,4vw,32px)}
+.horas{background:#fff;box-shadow:inset 0 0 0 2px var(--line)}
+.horas h3,.onde h3{font-size:1.7rem;margin-bottom:14px}
+.horas ul{list-style:none}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;font-weight:500}
+.horas li.hoje{background:var(--acc);color:var(--acc-ink,#fff);font-weight:700}
+.horas .cons{font-size:1.05rem}
+.onde{background:var(--onde-bg)}
+.onde address{font-style:normal;font-size:1.1rem}
+.onde .tels{margin-top:14px;display:grid;gap:2px}
+.onde .tels a{display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px;font-weight:500}
+.onde .acoes{animation:none;margin-top:18px}
+@media (min-width:900px){.vis{grid-template-columns:1fr 1fr}}
+footer{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 calc(110px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:grid;gap:18px}
+footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
+.previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
+.previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
+.fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.fab:active{transform:scale(.96)}
+.fab svg{width:26px;height:26px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#22181c;color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;font-size:.95rem;z-index:40;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important}
+  .fab{transform:none;transition:opacity .15s}
+}
+
+.linha-ouro{height:6px;background:linear-gradient(90deg,#D4A373,#F4D6CC,#D4A373)}
+h1,h2{font-weight:400}
+.cx{padding-top:40px;text-align:center;align-items:center}.cx .ilus{left:50%;transform:translateX(-50%)}
+.cx .ic{margin-top:6px}
+.lamp{animation:lamp .5s ease-out both}@keyframes lamp{from{opacity:.15}to{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.5L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4a10.4 10.4 0 0 1-1.6-5.5C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.3S21.8 25.9 16 25.9zm5.8-7.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></symbol><symbol id="i-secador" viewBox="0 0 120 120"><path d="M18 30h56c18 0 30 10 30 22s-12 22-30 22H18Z" style="fill:var(--ic-a,#6D2E46)"/><circle cx="74" cy="52" r="12" fill="#F4D6CC"/><circle cx="74" cy="52" r="5" style="fill:var(--ic-a,#6D2E46)"/><path d="M40 74l-6 32h18l4-32Z" style="fill:var(--ic-a,#6D2E46)"/><rect x="10" y="34" width="10" height="36" rx="3" fill="#D4A373"/><path d="M4 40H-2M4 52H-4M4 64H-2" stroke="#D4A373" stroke-width="3" stroke-linecap="round"/></symbol><symbol id="i-esmalte" viewBox="0 0 120 120"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#000" opacity=".12"/><rect x="48" y="12" width="24" height="40" rx="6" fill="#2B2B2B"/><rect x="34" y="50" width="52" height="56" rx="14" fill="#E2557A"/><rect x="42" y="58" width="10" height="34" rx="5" fill="#fff" opacity=".35"/><rect x="40" y="46" width="40" height="10" rx="4" fill="#D4A373"/></symbol><symbol id="i-escova" viewBox="0 0 120 120"><g transform="rotate(-35 60 60)"><rect x="54" y="62" width="12" height="52" rx="6" style="fill:var(--ic-a,#6D2E46)"/><rect x="40" y="8" width="40" height="58" rx="20" fill="#D4A373"/><g stroke="#4A3428" stroke-width="2.5" stroke-linecap="round"><path d="M40 16h-6M40 26h-7M40 36h-7M40 46h-7M40 56h-6M80 16h6M80 26h7M80 36h7M80 46h7M80 56h6"/></g></g></symbol><symbol id="i-tinta" viewBox="0 0 120 120"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#000" opacity=".12"/><path d="M16 66h66c0 22-14 38-33 38S16 88 16 66Z" fill="#F4D6CC"/><ellipse cx="49" cy="66" rx="33" ry="8" fill="#8E3B5A"/><path d="M84 70h14" stroke="#F4D6CC" stroke-width="8" stroke-linecap="round"/><g transform="rotate(35 80 40)"><rect x="76" y="2" width="8" height="52" rx="4" fill="#2B2B2B"/><path d="M72 52h16l-2 14h-12Z" fill="#8E3B5A"/></g></symbol><symbol id="i-batom" viewBox="0 0 120 120"><ellipse cx="60" cy="108" rx="50" ry="6" fill="#000" opacity=".12"/><rect x="42" y="66" width="36" height="40" rx="5" style="fill:var(--ic-a,#6D2E46)"/><rect x="46" y="48" width="28" height="22" rx="3" fill="#D4A373"/><path d="M50 48V26c0-6 6-12 18-16v38Z" fill="#C2185B"/></symbol></defs></svg>
+<header class="hero ">
+ <div class="linha-ouro" aria-hidden="true"></div>
+ <div class="wrap marca"><b>Lu Beauty Salon</b><a href="#visite">Horários</a></div>
+ <div class="wrap g">
+  <div class="txt">
+   <h1><span>Cabelo bem cuidado</span><span>com hora marcada.</span></h1>
+   <p class="lead">O Lu Beauty Salon fica na Rua João Marcatto, no Centro, em Jaraguá do Sul. Para agendar, é só chamar no WhatsApp.</p>
+   <div class="estado" id="estado">Confira os horários</div>
+   <div class="acoes">
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar horário</a>
+    <a class="btn btn-line" href="#vitrine">Ver serviços</a>
+   </div>
+   <p class="nota-linha">Nota 4,8 no Google, com 167 avaliações.</p>
+  </div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><rect x="40" y="18" width="280" height="300" rx="140" fill="#fff" stroke="#D4A373" stroke-width="6"/><rect x="60" y="38" width="240" height="262" rx="120" fill="#FBEFEA"/><circle class="lamp" style="animation-delay:0.80s" cx="70" cy="40" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:0.87s" cx="130" cy="22" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:0.94s" cx="180" cy="18" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.01s" cx="230" cy="22" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.08s" cx="290" cy="40" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.15s" cx="44" cy="100" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.22s" cx="316" cy="100" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.29s" cx="40" cy="170" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.36s" cx="320" cy="170" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.43s" cx="44" cy="240" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.50s" cx="316" cy="240" r="9" fill="#FFE7A8"/><g class="it" style="animation-delay:1.6s"><use href="#i-secador" x="100" y="60" width="160" height="160"/></g><g class="it" style="animation-delay:1.75s"><use href="#i-esmalte" x="80" y="186" width="100" height="100"/></g><g class="it" style="animation-delay:1.85s"><use href="#i-batom" x="182" y="186" width="100" height="100"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+ </div>
+</header>
+<main>
+<section class="sec" id="vitrine">
+ <div class="wrap">
+  <div class="vit-topo"><h2>Serviços</h2><p class="sub">Exemplos do que um salão de beleza costuma oferecer. As imagens são ilustrações. Os serviços e os valores reais entram aqui na versão final.</p></div>
+  <div class="trilho " tabindex="0" role="group" aria-label="Serviços, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-secador"/></svg></div><h3>Corte e escova</h3><p>Corte, escova e finalização.</p><a class="link" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20queria%20saber%20sobre%20corte%20e%20escova." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-tinta"/></svg></div><h3>Coloração</h3><p>Mechas, luzes ou cor inteira.</p><a class="link" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20queria%20saber%20sobre%20colora%C3%A7%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-esmalte"/></svg></div><h3>Manicure e pedicure</h3><p>Unhas das mãos e dos pés.</p><a class="link" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20queria%20saber%20sobre%20manicure%20e%20pedicure." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-escova"/></svg></div><h3>Tratamentos</h3><p>Hidratação e tratamentos para o cabelo.</p><a class="link" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20queria%20saber%20sobre%20tratamentos%20capilares." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-batom"/></svg></div><h3>Maquiagem</h3><p>Para festa, formatura ou casamento.</p><a class="link" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20queria%20saber%20sobre%20maquiagem." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+ </div>
+</section>
+<section class="sec on-dark" id="pedido">
+ <div class="wrap enc">
+  <div><h2>Agende seu horário</h2><p class="sub">Escolha o serviço e o dia. A mensagem sai pronta para o WhatsApp do salão e você pode editar antes de enviar.</p></div>
+  <form class="form" id="form" onsubmit="return false">
+   <fieldset><legend>Qual serviço?</legend><div class="chips"><label><input type="radio" name="o" value="um corte" checked><span>Corte</span></label><label><input type="radio" name="o" value="uma escova"><span>Escova</span></label><label><input type="radio" name="o" value="coloração"><span>Coloração</span></label><label><input type="radio" name="o" value="manicure"><span>Manicure</span></label><label><input type="radio" name="o" value="pedicure"><span>Pedicure</span></label><label><input type="radio" name="o" value="maquiagem"><span>Maquiagem</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Melhor período</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
+   <a class="btn btn-wa" id="enviar" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
+   <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
+  </form>
+ </div>
+</section>
+<section class="sec" id="avaliacoes">
+ <div class="wrap av">
+  <div>
+   <div class="grande" aria-label="Nota 4,8 de 5">4,8</div>
+   <svg class="estrelas" viewBox="0 0 158 28" role="img" aria-label="4,8 de 5 estrelas">
+    <defs><clipPath id="est"><rect width="142.1" height="28"/></clipPath><path id="e1" d="M14 1.5l3.9 8 8.8 1.2-6.4 6.2 1.6 8.7L14 21.3l-7.9 4.3 1.6-8.7L1.3 10.7l8.8-1.2z"/></defs>
+    <g style="fill:var(--star-off,#E2D7B5)"><use href="#e1"/><use href="#e1" x="30"/><use href="#e1" x="60"/><use href="#e1" x="90"/><use href="#e1" x="120"/></g>
+    <g fill="#E8A417" clip-path="url(#est)"><use href="#e1"/><use href="#e1" x="30"/><use href="#e1" x="60"/><use href="#e1" x="90"/><use href="#e1" x="120"/></g>
+   </svg>
+  </div>
+  <div>
+   <h2>167 avaliações no Google</h2>
+   <p class="sub" style="opacity:1">A nota média do Lu Beauty Salon no Google é 4,8.</p>
+   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Lu%20Beauty%20Salon%20%28Arte%20e%20Unhas%20Cabeleireiros%29%20R.%20Jo%C3%A3o%20Marcatto%2C%20260%2C%20sala%202%2C%20Edif%C3%ADcio%20Tower%20Center%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-670" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+  </div>
+ </div>
+</section>
+<section class="sec" id="visite">
+ <div class="wrap">
+  <h2>Venha ao salão</h2>
+  <div class="vis">
+   <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>8h às 20h</span></li><li data-d="2"><span>Terça</span><span>8h às 19h30</span></li><li data-d="3"><span>Quarta</span><span>8h às 19h30</span></li><li data-d="4"><span>Quinta</span><span>8h às 20h</span></li><li data-d="5"><span>Sexta</span><span>8h às 15h</span></li><li data-d="6"><span>Sábado</span><span>Fechado</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
+   <div class="card onde"><h3>Onde fica</h3><address>R. João Marcatto, 260, sala 2, Edifício Tower Center, Centro<br>Jaraguá do Sul, SC, 89251-670</address><div class="tels"><a href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Conversar pelo WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Lu%20Beauty%20Salon%20%28Arte%20e%20Unhas%20Cabeleireiros%29%20R.%20Jo%C3%A3o%20Marcatto%2C%20260%2C%20sala%202%2C%20Edif%C3%ADcio%20Tower%20Center%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-670" target="_blank" rel="noopener">Como chegar</a></div></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <b>Lu Beauty Salon</b>
+  <p>Salão de beleza em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil do Lu Beauty Salon no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+ </div>
+</footer>
+<a class="fab" id="fab" href="https://wa.me/554732752109?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20Lu%20Beauty%20Salon%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var H={"0": [], "1": [[480, 1200]], "2": [[480, 1170]], "3": [[480, 1170]], "4": [[480, 1200]], "5": [[480, 900]], "6": []}, CFG={"wa": "https://wa.me/554732752109", "copy": false, "base": "Olá! Vi o site do Lu Beauty Salon e queria agendar {o}", "extra": [["d", " para o dia {v}"], ["s1", ", de preferência {v}"]], "fim": ". Tem horário?", "ab": "Aberto", "fe": "Fechado", "dias": ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"]}, TZ='America/Sao_Paulo', WD={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+  function agora(){var o={};new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return {d:WD[o.weekday],m:+o.hour*60+ +o.minute,iso:o.year+'-'+o.month+'-'+o.day}}
+  function hm(x){var h=Math.floor(x/60),m=x%60;return h+'h'+(m?('0'+m).slice(-2):'')}
+  var n=agora();
+  if(H){
+    var el=document.getElementById('estado'),hoje=H[n.d]||[],ab=null,i,k;
+    for(i=0;i<hoje.length;i++)if(n.m>=hoje[i][0]&&n.m<hoje[i][1])ab=hoje[i];
+    if(ab){el.textContent=CFG.ab+' agora, fecha às '+hm(ab[1]);el.className='estado aberta'}
+    else{var prox=null;for(i=0;i<hoje.length;i++)if(hoje[i][0]>n.m){prox='hoje às '+hm(hoje[i][0]);break}
+      if(!prox)for(k=1;k<=7;k++){var dd=H[(n.d+k)%7];if(dd&&dd.length){prox=(k===1?'amanhã':CFG.dias[(n.d+k)%7])+' às '+hm(dd[0][0]);break}}
+      el.textContent=CFG.fe+' agora'+(prox?', abre '+prox:'');}
+    var li=document.querySelector('#horas li[data-d="'+n.d+'"]');if(li)li.classList.add('hoje');
+  }
+  var form=document.getElementById('form'),btn=document.getElementById('enviar'),dt=form.querySelector('input[type=date]');
+  if(dt)dt.min=n.iso;
+  function monta(){
+    var t=CFG.base,c=form.querySelector('input[name=o]:checked');
+    t=t.replace('{o}',c?c.value:'');
+    CFG.extra.forEach(function(x){var e=document.getElementById(x[0]);if(!e||!e.value.trim())return;var v=e.value.trim();if(e.type==='date'){var p=v.split('-');v=p[2]+'/'+p[1]}t+=x[1].replace('{v}',v)});
+    t+=CFG.fim;
+    if(CFG.copy){btn.dataset.msg=t;btn.href=CFG.wa}else btn.href=CFG.wa+'?text='+encodeURIComponent(t);
+  }
+  form.addEventListener('change',monta);form.addEventListener('input',monta);monta();
+  var toast=document.getElementById('toast');
+  function aviso(s){toast.textContent=s;toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},3200)}
+  document.querySelectorAll('[data-msg]').forEach(function(a){a.addEventListener('click',function(){var m=a.dataset.msg;if(m&&navigator.clipboard){navigator.clipboard.writeText(m).then(function(){aviso('Mensagem copiada. É só colar no WhatsApp.')},function(){})}})});
+  var fab=document.getElementById('fab'),cta=document.getElementById('cta-topo');
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){fab.classList.toggle('on',!e[0].isIntersecting)}).observe(cta);else fab.classList.add('on');
+})();
+</script>
+</body>
+</html>
