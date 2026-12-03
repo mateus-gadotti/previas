@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confeitaria Melânia | Confeitaria e café em Jaraguá do Sul</title>
+<meta name="description" content="Confeitaria Melânia, confeitaria e café no Centro de Jaraguá do Sul. Nota 4,6 no Google. Encomende pelo WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FFEDEF">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fram:#B5124A; --fram-d:#8A0D39; --rosa:#FFEDEF; --rosa-2:#F6A9BE; --rosa-3:#FFD3DC;
+  --pist:#DCEBC6; --pist-d:#27501F; --gema:#FFE29A; --vinho:#2A0F18; --papel:#FFFAF9; --wa:#0F8A4B;
+  --out:cubic-bezier(.22,1,.36,1);
+  --gut:clamp(20px,5.5vw,48px);
+  --serif:"Gloock","Georgia",serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth;overscroll-behavior-y:none}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.55;color:var(--vinho);background:var(--papel);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button,a,label,summary{touch-action:manipulation}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+.wrap{width:min(1180px,100% - 2*var(--gut));margin-inline:auto}
+:focus-visible{outline:3px solid var(--vinho);outline-offset:3px;border-radius:6px}
+.on-dark :focus-visible{outline-color:#fff}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;font:700 1rem/1 var(--sans);text-decoration:none;cursor:pointer;user-select:none;-webkit-user-select:none;transition:transform .12s ease-out,background-color .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-fram{background:var(--fram);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:transparent;color:var(--vinho);box-shadow:inset 0 0 0 2px var(--vinho)}
+.btn-branco{background:#fff;color:var(--fram-d)}
+@media (hover:hover) and (pointer:fine){
+  .btn-fram:hover{background:var(--fram-d)}
+  .btn-wa:hover{background:#0B7040}
+  .btn-line:hover{background:var(--vinho);color:#fff}
+  .link:hover{color:var(--fram)}
+}
+
+/* toldo */
+.toldo{filter:drop-shadow(0 5px 5px rgba(42,15,24,.16))}
+.toldo i{display:block;height:58px;transform-origin:top;animation:unroll .9s var(--out) both;
+  background:repeating-linear-gradient(90deg,var(--fram) 0 28px,#fff 28px 56px);
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 14px) no-repeat,radial-gradient(circle at 14px 0,#000 14px,transparent 14.6px) bottom/28px 14px repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - 14px) no-repeat,radial-gradient(circle at 14px 0,#000 14px,transparent 14.6px) bottom/28px 14px repeat-x}
+@keyframes unroll{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+/* hero */
+.hero{background:var(--rosa);padding-bottom:clamp(40px,8vw,96px)}
+.marca{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 0}
+.marca b{font:400 1.45rem/1.1 var(--serif);letter-spacing:-.01em}
+.marca a{font-weight:700;font-size:.95rem;padding:12px 0 12px 12px;text-underline-offset:4px}
+.hero .wrap.g{display:grid;gap:30px;padding-top:clamp(22px,5vw,56px)}
+h1{font-size:clamp(2.55rem,10.6vw,6rem);line-height:.98}
+h1 span{display:block;animation:subir .8s var(--out) both}
+h1 span:nth-child(1){animation-delay:.35s}
+h1 span:nth-child(2){animation-delay:.47s}
+.lead{max-width:30em;margin-top:18px;font-size:1.125rem;animation:subir .8s var(--out) .6s both}
+.estado{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:9px 16px 9px 14px;border-radius:999px;background:#fff;font-weight:700;font-size:.95rem;animation:subir .8s var(--out) .7s both}
+.estado::before{content:"";width:10px;height:10px;border-radius:50%;background:#B8A0A6;flex:none}
+.estado.aberta::before{background:#1C9B57;box-shadow:0 0 0 4px rgba(28,155,87,.18)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;animation:subir .8s var(--out) .8s both}
+.nota-linha{margin-top:18px;font-size:.95rem;opacity:.8;animation:subir .8s var(--out) .9s both}
+@keyframes subir{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.arte{position:relative;max-width:460px;width:100%;justify-self:center}
+.arte svg{display:block;width:100%;height:auto;overflow:visible}
+.it{animation:pousar .7s var(--out) both}
+@keyframes pousar{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+.chama{transform-box:fill-box;transform-origin:50% 100%;animation:chama 2.6s ease-in-out infinite}
+@keyframes chama{50%{transform:scale(.88,1.1)}}
+.vapor{animation:vapor 4.5s ease-in-out infinite}
+.vapor.b{animation-delay:-2s}
+@keyframes vapor{0%{opacity:0;transform:translateY(6px)}30%{opacity:.8}100%{opacity:0;transform:translateY(-10px)}}
+.arte small{display:block;text-align:center;margin-top:10px;font-size:.82rem;opacity:.65}
+
+@media (min-width:900px){
+  .hero .wrap.g{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}
+  h1{font-size:clamp(2.8rem,4.7vw,4.5rem)}
+  .arte{max-width:520px}
+  .marca b{font-size:1.7rem}
+}
+
+/* seções */
+.sec{padding-block:clamp(60px,12vw,120px)}
+h2{font-size:clamp(2.1rem,8vw,3.6rem);line-height:1.04}
+.sub{max-width:34em;margin-top:14px;opacity:.78}
+
+/* vitrine */
+#vitrine{background:var(--papel)}
+.vit-topo{margin-bottom:clamp(26px,5vw,48px)}
+.trilho{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;
+  margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-padding-inline:var(--gut);padding-bottom:6px}
+.trilho::-webkit-scrollbar{display:none}
+.cx{flex:0 0 78%;max-width:340px;scroll-snap-align:start;border-radius:28px;padding:22px 20px 20px;display:flex;flex-direction:column;position:relative;min-height:380px}
+.cx .ic{flex:1;display:grid;place-items:center;min-height:170px;margin:0 0 8px}
+.cx .ic svg{width:160px;height:160px}
+.cx h3{font-size:1.65rem;line-height:1.05;margin-top:auto}
+.cx p{margin-top:8px;font-size:.98rem;line-height:1.45}
+.cx .ilus{position:absolute;top:16px;left:16px;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.75)}
+.cx .link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:700;font-size:.95rem;text-underline-offset:4px}
+.c-bolo{background:var(--rosa-3)}.c-torta{background:var(--pist)}.c-doces{background:var(--gema)}.c-salg{background:#FFD9C2}.c-cafe{background:#EBD9F5}
+@media (min-width:900px){
+  .trilho{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;overflow:visible;margin-inline:0;padding-inline:0}
+  .cx{flex:none;max-width:none;min-height:340px}
+  .c-bolo{grid-column:span 5;grid-row:span 2;min-height:0}
+  .cx .ic svg{width:190px;height:190px}
+  .c-bolo .ic svg{width:300px;height:300px}
+  .c-bolo h3{font-size:2.3rem}
+  .c-torta{grid-column:span 4}.c-doces{grid-column:span 3}.c-salg{grid-column:span 4}.c-cafe{grid-column:span 3}
+}
+
+/* encomenda */
+#encomenda{background:var(--fram);color:#fff}
+#encomenda .sub{opacity:.92}
+.enc{display:grid;gap:30px;align-items:start}
+.form{background:#fff;color:var(--vinho);border-radius:28px;padding:clamp(20px,4vw,34px);display:grid;gap:22px}
+fieldset{border:0;min-width:0}
+legend,.lb{font-weight:700;font-size:1rem;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;box-shadow:inset 0 0 0 2px #E8CBD2;font-weight:500;transition:background-color .12s,color .12s,transform .12s ease-out}
+.chips input:checked+span{background:var(--vinho);color:#fff;box-shadow:none}
+.chips label:active span{transform:scale(.96)}
+.chips input:focus-visible+span{outline:3px solid var(--fram);outline-offset:3px}
+.dois{display:grid;gap:18px}
+select,input[type=date]{width:100%;min-height:50px;padding:0 14px;border-radius:14px;border:2px solid #E8CBD2;background:#fff;font:500 16px/1.2 var(--sans);color:var(--vinho);appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--vinho) 50%),linear-gradient(135deg,var(--vinho) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.form .nota{font-size:.88rem;opacity:.7;margin-top:-6px}
+.form .btn{width:100%}
+@media (min-width:900px){
+  .enc{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .dois{grid-template-columns:1fr 1fr}
+}
+
+/* avaliações */
+#avaliacoes{background:var(--pist);color:var(--pist-d)}
+.av{display:grid;gap:34px;align-items:center}
+.grande{font:400 clamp(6.5rem,32vw,13rem)/.85 var(--serif);letter-spacing:-.05em;color:var(--vinho)}
+.estrelas{display:block;margin-top:14px;width:158px;height:28px}
+.av p{max-width:30em}
+.av h2{color:var(--vinho)}
+.av .tx{color:var(--vinho)}
+.caixa{margin-top:22px;background:rgba(255,255,255,.62);border-radius:22px;padding:20px 20px 12px}
+.caixa p{font-size:.98rem}
+.caixa .link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+@media (min-width:900px){.av{grid-template-columns:auto 1fr;gap:80px}}
+
+/* visite */
+.vis{display:grid;gap:18px;margin-top:clamp(26px,5vw,44px)}
+.card{border-radius:28px;padding:clamp(20px,4vw,32px)}
+.horas{background:#fff;box-shadow:inset 0 0 0 2px #F1D3DA}
+.horas h3,.onde h3{font-size:1.7rem;margin-bottom:14px}
+.horas ul{list-style:none}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;font-weight:500}
+.horas li.hoje{background:var(--fram);color:#fff;font-weight:700}
+.onde{background:var(--rosa)}
+.onde address{font-style:normal;font-size:1.1rem}
+.onde .tels{margin-top:14px;display:grid;gap:2px}
+.onde .tels a{display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px;font-weight:500}
+.onde .acoes{animation:none;margin-top:18px}
+@media (min-width:900px){.vis{grid-template-columns:1fr 1fr}}
+
+/* rodapé */
+footer{background:var(--vinho);color:#E9D5DA;padding:48px 0 calc(110px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:grid;gap:18px}
+footer b{font:400 1.6rem/1.1 var(--serif);color:#fff}
+.previa{border-top:1px solid #4A2531;padding-top:18px;font-size:.88rem;max-width:56em;color:#C9AEB6}
+.previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+
+/* botão flutuante */
+.fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--sans);box-shadow:0 10px 26px rgba(15,138,75,.4);
+  opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
+.fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.fab:active{transform:scale(.96)}
+.fab svg{width:26px;height:26px}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .toldo i,h1 span,.lead,.estado,.acoes,.nota-linha,.it{animation:none}
+  .chama,.vapor{animation:none}.vapor{opacity:.6}
+  .fab{transform:none;transition:opacity .15s}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs>
+  <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.600 1.900 6.500L3.200 29l7.200-1.900c1.800 1 3.800 1.500 5.800 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.900c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.300 1.100 1.200-4.100-.3-.4a10.400 10.400 0 0 1-1.600-5.500C5.500 9.800 10.200 5.200 16 5.200s10.500 4.600 10.500 10.300S21.800 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100.8.400 1.500.6 2 .8.8.300 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></symbol>
+
+  <symbol id="i-bolo" viewBox="0 0 120 120">
+   <clipPath id="cb1"><rect x="16" y="62" width="88" height="38" rx="9"/></clipPath>
+   <clipPath id="cb2"><rect x="32" y="36" width="56" height="28" rx="8"/></clipPath>
+   <ellipse cx="60" cy="108" rx="54" ry="7" fill="#2A0F18" opacity=".12"/>
+   <rect x="8" y="99" width="104" height="7" rx="3.5" fill="#fff"/>
+   <rect x="16" y="62" width="88" height="38" rx="9" fill="#F6A9BE"/>
+   <path clip-path="url(#cb1)" d="M16 62H104V71q-11 12-22 0q-11 12-22 0q-11 12-22 0q-11 12-22 0Z" fill="#fff"/>
+   <g fill="#B5124A"><circle cx="28" cy="88" r="2.4"/><circle cx="46" cy="92" r="2.4"/><circle cx="64" cy="87" r="2.4"/><circle cx="82" cy="92" r="2.4"/><circle cx="95" cy="86" r="2.4"/></g>
+   <g fill="#F2A93B"><circle cx="37" cy="85" r="2.4"/><circle cx="55" cy="95" r="2.4"/><circle cx="73" cy="94" r="2.4"/><circle cx="90" cy="95" r="2.4"/></g>
+   <rect x="32" y="36" width="56" height="28" rx="8" fill="#7A3B2E"/>
+   <path clip-path="url(#cb2)" d="M32 36H88V44q-7 10-14 0q-7 10-14 0q-7 10-14 0q-7 10-14 0Z" fill="#DCEBC6"/>
+   <g><rect x="46" y="24" width="4" height="13" rx="2" fill="#F2A93B"/><rect x="58" y="22" width="4" height="15" rx="2" fill="#8FBF6A"/><rect x="70" y="24" width="4" height="13" rx="2" fill="#F6A9BE"/></g>
+   <g fill="#FFC83D"><ellipse class="chama" cx="48" cy="19" rx="2.8" ry="4.6"/><ellipse class="chama" style="animation-delay:-.9s" cx="60" cy="17" rx="2.8" ry="4.6"/><ellipse class="chama" style="animation-delay:-1.7s" cx="72" cy="19" rx="2.8" ry="4.6"/></g>
+  </symbol>
+
+  <symbol id="i-torta" viewBox="0 0 120 120">
+   <clipPath id="ct"><rect x="18" y="58" width="84" height="44" rx="9"/></clipPath>
+   <ellipse cx="60" cy="108" rx="52" ry="7" fill="#2A0F18" opacity=".12"/>
+   <rect x="8" y="99" width="104" height="7" rx="3.5" fill="#fff"/>
+   <g clip-path="url(#ct)">
+    <rect x="18" y="58" width="84" height="44" fill="#E9B26A"/>
+    <rect x="18" y="72" width="84" height="7" fill="#FFF4F1"/>
+    <rect x="18" y="87" width="84" height="7" fill="#FFF4F1"/>
+    <rect x="18" y="94" width="84" height="8" fill="#D99A4E"/>
+    <path d="M18 58H102V66c-4 9-9 9-12 2-3 7-8 9-12 1-4 8-9 6-12-1-4 8-10 7-12-1-4 8-8 8-12 1-2 4-6 4-9 0Z" fill="#C2185B"/>
+   </g>
+   <path d="M60 64C46 62 41 52 46 44c3-5 10-5 14-1 4-4 11-4 14 1 5 8 0 18-14 20Z" fill="#E0284F"/>
+   <path d="M51 43q9-9 18 0q-9-3-18 0Z" fill="#3E8E41"/><path d="M60 42v-5" stroke="#3E8E41" stroke-width="2.4" stroke-linecap="round"/>
+   <g fill="#FFD3DC"><ellipse cx="53" cy="51" rx="1.3" ry="2"/><ellipse cx="60" cy="55" rx="1.3" ry="2"/><ellipse cx="67" cy="51" rx="1.3" ry="2"/><ellipse cx="58" cy="48" rx="1.3" ry="2"/><ellipse cx="63" cy="59" rx="1.3" ry="2"/><ellipse cx="56" cy="59" rx="1.3" ry="2"/></g>
+  </symbol>
+
+  <symbol id="i-doces" viewBox="0 0 120 120">
+   <ellipse cx="60" cy="108" rx="56" ry="6" fill="#2A0F18" opacity=".12"/>
+   <g id="copo"><path d="M14 84h28l-4 21H18Z" fill="#F6A9BE"/><path d="M22 85l1.600 20M28 85v20M34 85l-1.600 20" stroke="#E58CA6" stroke-width="1.600" fill="none"/><path d="M14 85q3.500-5 7 0q3.500-5 7 0q3.500-5 7 0q3.500-5 7 0" fill="none" stroke="#E58CA6" stroke-width="2.200" stroke-linecap="round"/></g>
+   <use href="#copo" x="32"/><use href="#copo" x="64"/>
+   <circle cx="28" cy="74" r="16" fill="#5A2B25"/>
+   <g fill="#F2A93B"><rect x="19" y="68" width="4" height="1.800" rx=".9" transform="rotate(30 21 69)"/><rect x="29" y="62" width="4" height="1.800" rx=".9" transform="rotate(-20 31 63)"/><rect x="34" y="73" width="4" height="1.800" rx=".9" transform="rotate(60 36 74)"/><rect x="21" y="78" width="4" height="1.800" rx=".9"/></g>
+   <g fill="#FBD3DC"><rect x="27" y="71" width="4" height="1.800" rx=".9" transform="rotate(-40 29 72)"/><rect x="22" y="73" width="4" height="1.800" rx=".9" transform="rotate(80 24 74)"/><rect x="31" y="79" width="4" height="1.800" rx=".9" transform="rotate(20 33 80)"/></g>
+   <circle cx="60" cy="74" r="16" fill="#FFFDFB"/>
+   <g fill="#E9DCCB"><circle cx="53" cy="68" r="1.800"/><circle cx="62" cy="64" r="1.800"/><circle cx="68" cy="72" r="1.800"/><circle cx="57" cy="77" r="1.800"/><circle cx="65" cy="81" r="1.800"/><circle cx="52" cy="80" r="1.800"/></g>
+   <circle cx="60" cy="68" r="2.600" fill="#B5124A"/>
+   <circle cx="92" cy="74" r="16" fill="#BFD79A"/>
+   <g fill="#5E8C3A"><circle cx="85" cy="68" r="1.700"/><circle cx="94" cy="64" r="1.700"/><circle cx="99" cy="73" r="1.700"/><circle cx="89" cy="78" r="1.700"/><circle cx="97" cy="81" r="1.700"/><circle cx="84" cy="79" r="1.700"/></g>
+  </symbol>
+
+  <symbol id="i-cafe" viewBox="0 0 120 120">
+   <clipPath id="cc"><path d="M24 54H86V66C86 85 74 97 55 97C36 97 24 85 24 66Z"/></clipPath>
+   <path class="vapor" d="M44 42c-6-7 6-10 0-19" fill="none" stroke="#C97C95" stroke-width="3" stroke-linecap="round"/>
+   <path class="vapor b" d="M58 42c-6-7 6-10 0-21" fill="none" stroke="#C97C95" stroke-width="3" stroke-linecap="round"/>
+   <path class="vapor" style="animation-delay:-3.200s" d="M72 42c-6-7 6-10 0-17" fill="none" stroke="#C97C95" stroke-width="3" stroke-linecap="round"/>
+   <ellipse cx="60" cy="107" rx="54" ry="6" fill="#2A0F18" opacity=".12"/>
+   <ellipse cx="55" cy="101" rx="42" ry="8" fill="#fff"/>
+   <path d="M86 62c16-1 16 20-2 22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+   <path d="M24 54H86V66C86 85 74 97 55 97C36 97 24 85 24 66Z" fill="#fff"/>
+   <rect clip-path="url(#cc)" x="24" y="66" width="62" height="7" fill="#B5124A"/>
+   <ellipse cx="55" cy="54" rx="31" ry="7" fill="#5A2B25"/>
+   <path d="M55 57c-6-4-7-8-3-8 2 0 3 1 3 2 0-1 1-2 3-2 4 0 3 4-3 8Z" fill="#E9C9A6"/>
+  </symbol>
+
+  <symbol id="i-salgado" viewBox="0 0 120 120">
+   <ellipse cx="60" cy="108" rx="54" ry="6" fill="#2A0F18" opacity=".12"/>
+   <rect x="8" y="99" width="104" height="7" rx="3.5" fill="#fff"/>
+   <circle cx="22" cy="90" r="12" fill="#F0C16A"/><circle cx="18" cy="86" r="1.800" fill="#DDA24B"/><circle cx="26" cy="92" r="1.800" fill="#DDA24B"/><circle cx="21" cy="95" r="1.800" fill="#DDA24B"/>
+   <circle cx="100" cy="91" r="11" fill="#F0C16A"/><circle cx="96" cy="88" r="1.800" fill="#DDA24B"/><circle cx="103" cy="94" r="1.800" fill="#DDA24B"/>
+   <path d="M61 14C65 14 67 20 71 29C81 45 90 58 90 75C90 91 77 99 60 99C43 99 30 91 30 75C30 58 39 45 49 29C53 20 57 14 61 14Z" fill="#E39A32"/>
+   <path d="M71 29C81 45 90 58 90 75C90 91 77 99 60 99C74 96 80 84 78 70C76 54 68 42 62 22C66 18 68 22 71 29Z" fill="#C97F1F" opacity=".55"/>
+   <ellipse cx="48" cy="64" rx="5" ry="14" fill="#fff" opacity=".32" transform="rotate(14 48 64)"/>
+   <g fill="#C97F1F"><circle cx="56" cy="84" r="1.500"/><circle cx="66" cy="76" r="1.500"/><circle cx="52" cy="73" r="1.500"/><circle cx="70" cy="88" r="1.500"/><circle cx="60" cy="62" r="1.500"/></g>
+  </symbol>
+ </defs>
+</svg>
+
+<header class="hero">
+ <div class="toldo" aria-hidden="true"><i></i></div>
+ <div class="wrap marca"><b>Confeitaria Melânia</b><a href="#visite">Horários</a></div>
+ <div class="wrap g">
+  <div>
+   <h1><span>Do café da manhã</span><span>ao bolo da festa.</span></h1>
+   <p class="lead">A Confeitaria Melânia fica na Rua Guilherme Weege, no Centro de Jaraguá do Sul. Para encomendar, é só chamar no WhatsApp.</p>
+   <div class="estado" id="estado">Confira os horários</div>
+   <div class="acoes">
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547984247897?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Confeitaria%20Mel%C3%A2nia%20e%20gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar pelo WhatsApp</a>
+    <a class="btn btn-line" href="#vitrine">Ver a vitrine</a>
+   </div>
+   <p class="nota-linha">Nota 4,6 no Google, com 1.575 avaliações.</p>
+  </div>
+  <div class="arte" aria-hidden="true">
+   <svg viewBox="0 0 360 310">
+    <rect x="6" y="6" width="348" height="290" rx="30" fill="#fff" fill-opacity=".7" stroke="#B5124A" stroke-width="3"/>
+    <rect x="22" y="152" width="316" height="7" rx="3.5" fill="#F6A9BE"/>
+    <rect x="22" y="278" width="316" height="7" rx="3.5" fill="#F6A9BE"/>
+    <path d="M30 28q4-10 14-12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+    <g class="it" style="animation-delay:1.1s"><use href="#i-torta" x="18" y="60" width="104" height="104"/></g>
+    <g class="it" style="animation-delay:1s"><use href="#i-bolo" x="106" y="22" width="148" height="148"/></g>
+    <g class="it" style="animation-delay:1.25s"><use href="#i-doces" x="240" y="60" width="104" height="104"/></g>
+    <g class="it" style="animation-delay:1.4s"><use href="#i-cafe" x="52" y="178" width="108" height="108"/></g>
+    <g class="it" style="animation-delay:1.5s"><use href="#i-salgado" x="196" y="178" width="108" height="108"/></g>
+   </svg>
+   <small>Ilustração de exemplo, não são fotos da loja.</small>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="sec" id="vitrine">
+ <div class="wrap">
+  <div class="vit-topo">
+   <h2>A vitrine</h2>
+   <p class="sub">Exemplos do que uma confeitaria com café costuma servir. As imagens são ilustrações. O cardápio real da Melânia entra aqui na versão final.</p>
+  </div>
+  <div class="trilho" tabindex="0" role="group" aria-label="Vitrine de exemplo, deslize para o lado">
+   <article class="cx c-bolo"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-bolo"/></svg></div><h3>Bolos de festa</h3><p>Aniversário, batizado, almoço de família. Conte a data e o número de convidados e a Melânia passa as opções.</p><a class="link" href="https://wa.me/5547984247897?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Confeitaria%20Mel%C3%A2nia%20e%20queria%20saber%20sobre%20bolos%20de%20festa." target="_blank" rel="noopener">Perguntar sobre bolos</a></article>
+   <article class="cx c-torta"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-torta"/></svg></div><h3>Tortas</h3><p>Para levar pra casa ou comer com um café.</p><a class="link" href="https://wa.me/5547984247897?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Confeitaria%20Mel%C3%A2nia%20e%20queria%20saber%20sobre%20tortas." target="_blank" rel="noopener">Perguntar sobre tortas</a></article>
+   <article class="cx c-doces"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-doces"/></svg></div><h3>Doces finos</h3><p>Brigadeiros, beijinhos e outros docinhos para festa ou presente.</p><a class="link" href="https://wa.me/5547984247897?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Confeitaria%20Mel%C3%A2nia%20e%20queria%20saber%20sobre%20doces%20finos." target="_blank" rel="noopener">Perguntar sobre doces</a></article>
+   <article class="cx c-salg"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-salgado"/></svg></div><h3>Salgados</h3><p>Coxinha, pão de queijo e companhia, para o lanche ou para encomendar em quantidade.</p><a class="link" href="https://wa.me/5547984247897?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Confeitaria%20Mel%C3%A2nia%20e%20queria%20saber%20sobre%20salgados." target="_blank" rel="noopener">Perguntar sobre salgados</a></article>
+   <article class="cx c-cafe"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-cafe"/></svg></div><h3>Cafés</h3><p>Uma xícara pra acompanhar o doce.</p><a class="link" href="#visite">Ver horários</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec on-dark" id="encomenda">
+ <div class="wrap enc">
+  <div>
+   <h2>Faça sua encomenda</h2>
+   <p class="sub">Escolha o que você precisa. A mensagem sai pronta para o WhatsApp da Melânia e você pode editar antes de enviar.</p>
+  </div>
+  <form class="form" id="form" onsubmit="return false">
+   <fieldset>
+    <legend>O que você quer encomendar?</legend>
+    <div class="chips">
+     <label><input type="radio" name="o" value="um bolo de festa" checked><span>Bolo de festa</span></label>
+     <label><input type="radio" name="o" value="uma torta"><span>Torta</span></label>
+     <label><input type="radio" name="o" value="doces finos"><span>Doces finos</span></label>
+     <label><input type="radio" name="o" value="salgados"><span>Salgados</span></label>
+     <label><input type="radio" name="o" value="uma encomenda para o café da manhã"><span>Café da manhã</span></label>
+    </div>
+   </fieldset>
+   <div class="dois">
+    <div><label class="lb" for="pessoas">Para quantas pessoas?</label>
+     <select id="pessoas"><option value="">Ainda não sei</option><option value="até 10 pessoas">Até 10</option><option value="10 a 20 pessoas">10 a 20</option><option value="20 a 40 pessoas">20 a 40</option><option value="mais de 40 pessoas">Mais de 40</option></select></div>
+    <div><label class="lb" for="data">Para quando?</label><input type="date" id="data"></div>
+   </div>
+   <a class="btn btn-wa" id="enviar" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
+   <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
+  </form>
+ </div>
+</section>
+
+<section class="sec" id="avaliacoes">
+ <div class="wrap av">
+  <div>
+   <div class="grande" aria-label="Nota 4,6 de 5">4,6</div>
+   <svg class="estrelas" viewBox="0 0 158 28" role="img" aria-label="4,6 de 5 estrelas">
+    <defs><clipPath id="est"><rect width="145" height="28"/></clipPath>
+    <path id="e1" d="M14 1.500l3.900 8 8.800 1.200-6.400 6.200 1.600 8.700L14 21.300l-7.900 4.300 1.600-8.700L1.300 10.700l8.800-1.200z"/></defs>
+    <g fill="#E8D9A5"><use href="#e1"/><use href="#e1" x="30"/><use href="#e1" x="60"/><use href="#e1" x="90"/><use href="#e1" x="120"/></g>
+    <g fill="#E8A417" clip-path="url(#est)"><use href="#e1"/><use href="#e1" x="30"/><use href="#e1" x="60"/><use href="#e1" x="90"/><use href="#e1" x="120"/></g>
+   </svg>
+  </div>
+  <div class="tx">
+   <h2>1.575 avaliações no Google</h2>
+   <p class="sub" style="opacity:1">A nota média da Confeitaria Melânia é 4,6. A faixa de preço marcada no Google é $$.</p>
+   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização da Melânia.</p><a class="link" href="https://www.google.com/maps/search/?api=1&query=Confeitaria%20Mel%C3%A2nia%20R.%20Guilherme%20Weege%2C%20322%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="visite">
+ <div class="wrap">
+  <h2>Passe por aqui</h2>
+  <div class="vis">
+   <div class="card horas">
+    <h3>Horários</h3>
+    <ul id="horas">
+     <li data-d="1"><span>Segunda</span><span>6h30 às 19h</span></li>
+     <li data-d="2"><span>Terça</span><span>6h30 às 19h</span></li>
+     <li data-d="3"><span>Quarta</span><span>6h30 às 19h</span></li>
+     <li data-d="4"><span>Quinta</span><span>6h30 às 19h</span></li>
+     <li data-d="5"><span>Sexta</span><span>6h30 às 19h</span></li>
+     <li data-d="6"><span>Sábado</span><span>6h30 às 19h</span></li>
+     <li data-d="0"><span>Domingo</span><span>13h às 19h</span></li>
+    </ul>
+   </div>
+   <div class="card onde">
+    <h3>Onde fica</h3>
+    <address>R. Guilherme Weege, 322, Centro<br>Jaraguá do Sul, SC, 89251-610</address>
+    <div class="tels"><a href="https://wa.me/5547984247897" target="_blank" rel="noopener">(47) 98424-7897, encomendas por WhatsApp</a><a href="tel:+554733719149">(47) 3371-9149, telefone fixo</a></div>
+    <div class="acoes"><a class="btn btn-fram" href="https://www.google.com/maps/search/?api=1&query=Confeitaria%20Mel%C3%A2nia%20R.%20Guilherme%20Weege%2C%20322%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC" target="_blank" rel="noopener">Como chegar</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <b>Confeitaria Melânia</b>
+  <p>Confeitaria e café no Centro de Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da Confeitaria Melânia no Google. Os produtos são ilustrações de exemplo, sem fotos reais e sem confirmação de cardápio. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+ </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/5547984247897?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Confeitaria%20Mel%C3%A2nia%20e%20gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar</a>
+
+<script>
+(function(){
+  var TZ='America/Sao_Paulo', WD={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+  var H={0:[780,1140],1:[390,1140],2:[390,1140],3:[390,1140],4:[390,1140],5:[390,1140],6:[390,1140]};
+  function agora(){
+    var o={};new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+    return {d:WD[o.weekday],m:+o.hour*60+ +o.minute,iso:o.year+'-'+o.month+'-'+o.day};
+  }
+  function hm(min){var h=Math.floor(min/60),m=min%60;return h+'h'+(m?('0'+m).slice(-2):'')}
+  var n=agora(), el=document.getElementById('estado'), h=H[n.d];
+  if(n.m>=h[0]&&n.m<h[1]){el.textContent='Aberta agora, fecha às '+hm(h[1]);el.className='estado aberta'}
+  else{
+    var txt;
+    if(n.m<h[0]) txt='abre hoje às '+hm(h[0]);
+    else txt='abre amanhã às '+hm(H[(n.d+1)%7][0]);
+    el.textContent='Fechada agora, '+txt;
+  }
+  var li=document.querySelector('#horas li[data-d="'+n.d+'"]');if(li)li.classList.add('hoje');
+
+  var data=document.getElementById('data');data.min=n.iso;
+  var form=document.getElementById('form'),btn=document.getElementById('enviar'),ped=document.getElementById('pessoas');
+  function monta(){
+    var o=form.querySelector('input[name=o]:checked').value,t='Olá! Vi o site da Confeitaria Melânia e queria encomendar '+o;
+    if(ped.value)t+=' para '+ped.value;
+    if(data.value){var p=data.value.split('-');t+=', para o dia '+p[2]+'/'+p[1]}
+    t+='. Podem me passar as opções e os valores?';
+    btn.href='https://wa.me/5547984247897?text='+encodeURIComponent(t);
+  }
+  form.addEventListener('change',monta);monta();
+
+  var fab=document.getElementById('fab'),cta=document.getElementById('cta-topo');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){fab.classList.toggle('on',!e[0].isIntersecting)},{rootMargin:'0px'}).observe(cta);
+  }else fab.classList.add('on');
+})();
+</script>
+</body>
+</html>
