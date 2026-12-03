@@ -6,11 +6,12 @@
 <title>Casa Pet | Pet shop em Jaraguá do Sul</title>
 <meta name="description" content="Casa Pet, pet shop em Jaraguá do Sul. Nota 4,8 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#E2F6F4">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Fredoka",system-ui,sans-serif;--body:"Nunito Sans",system-ui,sans-serif;--dw:600;--dls:-.01em;--ink:#24203A;--paper:#FFFDF8;--hero-bg:#E2F6F4;--acc:#5B3A8E;--acc-d:#47297A;--ped-bg:#5B3A8E;--av-bg:#FFC93C;--av-ink:#24203A;--line:#D9D3E6;--k1:#BDEBE7;--k2:#FFE7A6;--k3:#E6DCF5;--k4:#FFD9CF;--k5:#DCF0D2;--onde-bg:#E2F6F4;--foot-bg:#24203A;--foot-ink:#D6D2E4;--cr:34px;--pill-bg:#fff;--ic-a:#19A7A0;--ic-b:#127E79;--ic-c:#5B3A8E;--ic-d:#FFC93C;--h1:clamp(2.5rem,10.6vw,5.6rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -159,30 +172,36 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
  <div class="wrap marca"><b>Casa Pet</b><a href="#visite">Horários</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Tudo pro seu pet</span><span>em um só lugar.</span></h1>
-   <p class="lead">A Casa Pet fica na Rua Domingos Rodrigues da Nova, no Centro, em Jaraguá do Sul. Pergunte o que precisa pelo WhatsApp.</p>
+   <h1><span>Pet de casa</span><span>merece mimo.</span></h1>
+   <p class="lead">A Casa Pet fica no Centro. Pergunta no WhatsApp o que o seu pet precisa, que a gente ajuda.</p>
    <div class="estado" id="estado">Confira os horários</div>
    <div class="acoes">
     <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
-    <a class="btn btn-line" href="#vitrine">Ver produtos</a>
+    <a class="btn btn-line" href="#vitrine">Ver o que tem</a>
    </div>
-   <p class="nota-linha">Nota 4,8 no Google, com 34 avaliações.</p>
+   <p class="nota-linha">Nota 4,8 no Google (34 avaliações).</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 320"><path class="blob" d="M182 20c70 0 150 40 156 120s-50 160-150 166S22 280 20 180 100 20 182 20Z" fill="#fff"/><g class="pata" style="animation-delay:0.60s" transform="translate(20 250) rotate(-20)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:0.72s" transform="translate(52 222) rotate(-10)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:0.84s" transform="translate(70 184) rotate(5)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:0.96s" transform="translate(108 170) rotate(15)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:1.08s" transform="translate(130 130) rotate(10)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:1.20s" transform="translate(170 120) rotate(20)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="it" style="animation-delay:1.0s"><use href="#i-racao" x="110" y="40" width="150" height="150"/></g><g class="it" style="animation-delay:1.2s"><use href="#i-osso" x="34" y="170" width="110" height="110"/></g><g class="it" style="animation-delay:1.3s"><use href="#i-coleira" x="214" y="168" width="110" height="110"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 320"><path class="blob" d="M182 20c70 0 150 40 156 120s-50 160-150 166S22 280 20 180 100 20 182 20Z" fill="#fff"/><g class="pata" style="animation-delay:0.60s" transform="translate(20 250) rotate(-20)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:0.72s" transform="translate(52 222) rotate(-10)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:0.84s" transform="translate(70 184) rotate(5)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:0.96s" transform="translate(108 170) rotate(15)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:1.08s" transform="translate(130 130) rotate(10)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="pata" style="animation-delay:1.20s" transform="translate(170 120) rotate(20)"><ellipse cx="0" cy="6" rx="7" ry="6"/><circle cx="-7" cy="-3" r="2.8"/><circle cx="-2.5" cy="-7" r="2.8"/><circle cx="2.5" cy="-7" r="2.8"/><circle cx="7" cy="-3" r="2.8"/></g><g class="it" style="animation-delay:1.0s"><use href="#i-racao" x="110" y="40" width="150" height="150"/></g><g class="it" style="animation-delay:1.2s"><use href="#i-osso" x="34" y="170" width="110" height="110"/></g><g class="it" style="animation-delay:1.3s"><use href="#i-coleira" x="214" y="168" width="110" height="110"/></g></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>Para o seu pet</h2><p class="sub">Exemplos do que um pet shop costuma oferecer. As imagens são ilustrações. Os produtos e serviços reais entram aqui na versão final.</p></div>
-  <div class="trilho q4" tabindex="0" role="group" aria-label="Para o seu pet, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-racao"/></svg></div><h3>Rações</h3><p>Para cães e gatos, de todos os tamanhos e idades.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20ra%C3%A7%C3%B5es." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-banho"/></svg></div><h3>Banho e tosa</h3><p>Pergunte se a casa faz e quais horários tem.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20banho%20e%20tosa." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-osso"/></svg></div><h3>Petiscos e brinquedos</h3><p>Para distrair e agradar.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20petiscos%20e%20brinquedos." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-coleira"/></svg></div><h3>Coleiras e acessórios</h3><p>Coleira, guia, caminha e comedouro.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20acess%C3%B3rios." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>O que o pet precisa</h2><p class="sub">Cada pet é de um jeito. Conta o seu.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho q4" tabindex="0" role="group" aria-label="O que o pet precisa, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-racao"/></svg></div><h3>Rações</h3><p>Pra cães e gatos. Conta o porte e a idade do seu pet.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20ra%C3%A7%C3%B5es." target="_blank" rel="noopener">Perguntar de ração</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-banho"/></svg></div><h3>Banho e tosa</h3><p>Pergunta se tem e quais horários.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20banho%20e%20tosa." target="_blank" rel="noopener">Perguntar de banho</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-osso"/></svg></div><h3>Petiscos e brinquedos</h3><p>Um agrado pro pet, ou pra ele gastar energia.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20petiscos%20e%20brinquedos." target="_blank" rel="noopener">Perguntar dos petiscos</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-coleira"/></svg></div><h3>Acessórios</h3><p>Coleira, guia, caminha e comedouro.</p><a class="link" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20queria%20saber%20sobre%20acess%C3%B3rios." target="_blank" rel="noopener">Perguntar dos acessórios</a></article></div>
+ </div>
+</section>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Dúvida de tutor</span><h2>Não sabe o que comprar? Pergunta</h2></div>
+  <div class="so-c"><p>Ração, petisco, banho. Cada bicho é de um jeito. Chama no WhatsApp e conversa com a gente.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Pergunte pelo WhatsApp</h2><p class="sub">Escolha o assunto e o porte do pet. A mensagem sai pronta para o WhatsApp da loja e você pode editar antes de enviar.</p></div>
+  <div><h2>Conta o que ele precisa</h2><p class="sub">Escolhe o assunto e o porte. A mensagem já vai pronta pro WhatsApp, dá pra mudar antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
-   <fieldset><legend>Sobre o que você quer saber?</legend><div class="chips"><label><input type="radio" name="o" value="ração" checked><span>Ração</span></label><label><input type="radio" name="o" value="banho e tosa"><span>Banho e tosa</span></label><label><input type="radio" name="o" value="petiscos e brinquedos"><span>Petiscos</span></label><label><input type="radio" name="o" value="acessórios"><span>Acessórios</span></label></div></fieldset><div class="dois"><div><label class="lb" for="s1">Porte do pet</label><select id="s1"><option value="">Não sei / tanto faz</option><option value="pequeno">Pequeno</option><option value="médio">Médio</option><option value="grande">Grande</option><option value="gato">É um gato</option></select></div></div>
+   <fieldset><legend>Sobre o que você quer saber?</legend><div class="chips"><label><input type="radio" name="o" value="ração" checked><span>Ração</span></label><label><input type="radio" name="o" value="banho e tosa"><span>Banho e tosa</span></label><label><input type="radio" name="o" value="petiscos e brinquedos"><span>Petiscos</span></label><label><input type="radio" name="o" value="acessórios"><span>Acessórios</span></label></div></fieldset><div class="dois"><div><label class="lb" for="s1">Qual o porte do pet?</label><select id="s1"><option value="">Não sei / tanto faz</option><option value="pequeno">Pequeno</option><option value="médio">Médio</option><option value="grande">Grande</option><option value="gato">É um gato</option></select></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
    <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
   </form>
@@ -199,15 +218,15 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
    </svg>
   </div>
   <div>
-   <h2>34 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média da Casa Pet no Google é 4,8.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Pet%20R.%20Domingos%20Rodrigues%20da%20Nova%2C%20435%20-%20sala%203%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-640" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+   <h2>34 clientes já avaliaram</h2>
+   <p class="sub" style="opacity:1">Nota 4,8 no Google. Quem tem pet sabe: confiança é tudo. Dá uma olhada no que os clientes escreveram.</p>
+   <div class="caixa"><p>O que o pessoal escreveu está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Pet%20R.%20Domingos%20Rodrigues%20da%20Nova%2C%20435%20-%20sala%203%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-640" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
 <section class="sec" id="visite">
  <div class="wrap">
-  <h2>Passe na loja</h2>
+  <h2>Vem conhecer</h2>
   <div class="vis">
    <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>8h30 às 11h e 13h30 às 17h</span></li><li data-d="2"><span>Terça</span><span>8h30 às 11h e 13h30 às 17h</span></li><li data-d="3"><span>Quarta</span><span>8h30 às 11h e 13h30 às 17h</span></li><li data-d="4"><span>Quinta</span><span>8h30 às 11h e 13h30 às 17h</span></li><li data-d="5"><span>Sexta</span><span>8h30 às 11h30 e 13h30 às 18h</span></li><li data-d="6"><span>Sábado</span><span>7h30 às 11h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
    <div class="card onde"><h3>Onde fica</h3><address>R. Domingos Rodrigues da Nova, 435, sala 3, Centro<br>Jaraguá do Sul, SC, 89251-640</address><div class="tels"><a href="https://wa.me/5547996531627" target="_blank" rel="noopener">(47) 99653-1627, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Pet%20R.%20Domingos%20Rodrigues%20da%20Nova%2C%20435%20-%20sala%203%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-640" target="_blank" rel="noopener">Como chegar</a></div></div>
@@ -218,11 +237,11 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
 <footer>
  <div class="wrap">
   <b>Casa Pet</b>
-  <p>Pet shop em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da Casa Pet no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Pet shop no Centro, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil da Casa Pet no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
-<a class="fab" id="fab" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+<a class="fab" id="fab" href="https://wa.me/5547996531627?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Casa%20Pet%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar</a>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){

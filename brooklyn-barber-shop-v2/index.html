@@ -6,11 +6,12 @@
 <title>Brooklyn Barber Shop | Barbearia em Jaraguá do Sul</title>
 <meta name="description" content="Brooklyn Barber Shop, barbearia em Jaraguá do Sul. Nota 4,9 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#1F1F24">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Big Shoulders Display",Impact,sans-serif;--body:"Work Sans",system-ui,sans-serif;--dw:800;--dls:.005em;--dcase:uppercase;--ink:#17201D;--paper:#EEF1EC;--hero-bg:#1F1F24;--hero-ink:#F3EEE2;--acc:#1F1F24;--acc-d:#141418;--ped-bg:#C8553D;--ped-ink:#17201D;--av-bg:#1F1F24;--av-ink:#F3EEE2;--line:#CCD4CC;--k1:#D9E2DA;--k2:#E9DEC7;--k3:#DDE3EA;--k4:#F0E6D8;--k5:#E3E7E1;--onde-bg:#E2E8E1;--foot-bg:#121215;--foot-ink:#C9D3CC;--cr:8px;--fr:10px;--br:10px;--chr:8px;--pill-bg:rgba(255,255,255,.1);--pill-ink:#F3EEE2;--ic-a:#C8553D;--ic-b:#1F1F24;--star-off:#45454D;--h1lh:.9;--h1:clamp(3rem,13.5vw,7rem);--h1d:clamp(3.4rem,6vw,6rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -165,33 +178,48 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
  <div class="wrap marca"><b>Brooklyn Barber Shop</b><a href="#visite">Horários</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Seu corte</span><span>com hora marcada.</span></h1>
-   <p class="lead">A Brooklyn Barber Shop fica na Rua dos Imigrantes, no bairro Rau, em Jaraguá do Sul. Para marcar horário, é só chamar no WhatsApp.</p>
+   <h1><span>Visual novo,</span><span>sem enrolação.</span></h1>
+   <p class="lead">A Brooklyn Barber Shop fica no bairro Rau e atende de terça a sexta, até as 20h. Marca pelo WhatsApp e chega na hora.</p>
    <div class="estado" id="estado">Confira os horários</div>
    <div class="acoes">
-    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Marcar horário</a>
-    <a class="btn btn-line" href="#vitrine">Ver serviços</a>
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Marcar meu horário</a>
+    <a class="btn btn-line" href="#vitrine">Ver os serviços</a>
    </div>
-   <p class="nota-linha">Nota 4,9 no Google, com 57 avaliações.</p>
+   <p class="nota-linha">Nota 4,9 no Google (57 avaliações).</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 340" class="selo"><circle cx="180" cy="170" r="160" fill="rgba(255,255,255,.04)" style="stroke:var(--ic-a)" stroke-width="2"/><circle cx="180" cy="170" r="132" fill="none" style="stroke:var(--ic-a)" stroke-width="1" stroke-dasharray="2 6"/><defs><path id="anel" d="M180 170m-146 0a146 146 0 1 1 292 0a146 146 0 1 1-292 0"/></defs><g class="giro"><text><textPath href="#anel" startOffset="0">JARAGUÁ DO SUL  ✦  SANTA CATARINA  ✦  JARAGUÁ DO SUL  ✦  SANTA CATARINA  ✦</textPath></text></g><g class="it" style="animation-delay:1.0s"><use href="#i-tesoura" x="100" y="70" width="160" height="160"/></g><g class="it" style="animation-delay:1.2s"><use href="#i-maquina" x="44" y="170" width="110" height="110"/></g><g class="it" style="animation-delay:1.3s"><use href="#i-navalha" x="206" y="176" width="110" height="110"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 340" class="selo"><circle cx="180" cy="170" r="160" fill="rgba(255,255,255,.04)" style="stroke:var(--ic-a)" stroke-width="2"/><circle cx="180" cy="170" r="132" fill="none" style="stroke:var(--ic-a)" stroke-width="1" stroke-dasharray="2 6"/><defs><path id="anel" d="M180 170m-146 0a146 146 0 1 1 292 0a146 146 0 1 1-292 0"/></defs><g class="giro"><text><textPath href="#anel" startOffset="0">JARAGUÁ DO SUL  ✦  SANTA CATARINA  ✦  JARAGUÁ DO SUL  ✦  SANTA CATARINA  ✦</textPath></text></g><g class="it" style="animation-delay:1.0s"><use href="#i-tesoura" x="100" y="70" width="160" height="160"/></g><g class="it" style="animation-delay:1.2s"><use href="#i-maquina" x="44" y="170" width="110" height="110"/></g><g class="it" style="animation-delay:1.3s"><use href="#i-navalha" x="206" y="176" width="110" height="110"/></g></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Na régua</span><h2>O detalhe faz a diferença</h2></div>
+  <div class="so-c"><p>Pezinho, risquinho, barba desenhada. Se você curte o detalhe, fala. Se prefere o simples, também.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
+ </div>
+</section>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>Serviços</h2><p class="sub">Exemplos do que uma barbearia costuma fazer. As imagens são ilustrações. Os serviços e os preços reais entram aqui na versão final.</p></div>
-  <div class="trilho q4" tabindex="0" role="group" aria-label="Serviços, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-tesoura"/></svg></div><h3>Corte de cabelo</h3><p>Na tesoura ou na máquina, do jeito que você pedir.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20corte%20de%20cabelo." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-navalha"/></svg></div><h3>Barba</h3><p>Barba feita ou só alinhada, com toalha quente.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20barba." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-maquina"/></svg></div><h3>Pezinho e acabamento</h3><p>Aquele retoque entre um corte e outro.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20pezinho%20e%20acabamento." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-pomada"/></svg></div><h3>Produtos</h3><p>Pomada, óleo de barba e o que mais a casa tiver.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20produtos." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>O que rola na cadeira</h2><p class="sub">Corte, barba e acabamento. Chega, senta e fala como quer.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho q4" tabindex="0" role="group" aria-label="O que rola na cadeira, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-tesoura"/></svg></div><h3>Cabelo</h3><p>Do corte social ao mais ousado. Mostra a referência e a gente vê o que combina.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20corte%20de%20cabelo." target="_blank" rel="noopener">Marcar meu cabelo</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-navalha"/></svg></div><h3>Barba</h3><p>Desenhada, aparada ou só no capricho.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20barba." target="_blank" rel="noopener">Marcar a barba</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-maquina"/></svg></div><h3>Acabamento</h3><p>Pezinho, risquinho e o toque final.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20pezinho%20e%20acabamento." target="_blank" rel="noopener">Pedir acabamento</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-pomada"/></svg></div><h3>Cuidado em casa</h3><p>Pergunta o que a casa indica pra manter o visual entre uma visita e outra.</p><a class="link" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20queria%20saber%20sobre%20produtos." target="_blank" rel="noopener">Perguntar</a></article></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Marque seu horário</h2><p class="sub">Escolha o serviço e o dia. A mensagem sai pronta para o WhatsApp da barbearia e você pode editar antes de enviar.</p></div>
+  <div><h2>Garante sua cadeira</h2><p class="sub">Escolhe o que quer fazer e o dia. A mensagem já vai pronta pro WhatsApp, dá pra mudar antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
-   <fieldset><legend>O que você quer fazer?</legend><div class="chips"><label><input type="radio" name="o" value="um corte" checked><span>Corte</span></label><label><input type="radio" name="o" value="a barba"><span>Barba</span></label><label><input type="radio" name="o" value="corte e barba"><span>Corte e barba</span></label><label><input type="radio" name="o" value="o pezinho"><span>Pezinho</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Melhor período</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
+   <fieldset><legend>O que você quer fazer?</legend><div class="chips"><label><input type="radio" name="o" value="um corte" checked><span>Corte</span></label><label><input type="radio" name="o" value="a barba"><span>Barba</span></label><label><input type="radio" name="o" value="corte e barba"><span>Corte e barba</span></label><label><input type="radio" name="o" value="o pezinho"><span>Pezinho</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Que horas é melhor?</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
    <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
   </form>
+ </div>
+</section>
+<section class="sec" id="visite">
+ <div class="wrap">
+  <h2>Onde é a barbearia</h2>
+  <div class="vis">
+   <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>Fechado</span></li><li data-d="2"><span>Terça</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="3"><span>Quarta</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="4"><span>Quinta</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="5"><span>Sexta</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="6"><span>Sábado</span><span>9h às 15h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
+   <div class="card onde"><h3>Onde fica</h3><address>R. dos Imigrantes, 304, sala 04, Rau<br>Jaraguá do Sul, SC, 89254-430</address><div class="tels"><a href="https://wa.me/5547996994424" target="_blank" rel="noopener">(47) 99699-4424, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Brooklyn%20Barber%20Shop%20R.%20dos%20Imigrantes%2C%20304%20-%20sala%2004%2C%20Rau%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089254-430" target="_blank" rel="noopener">Como chegar</a></div></div>
+  </div>
  </div>
 </section>
 <section class="sec" id="avaliacoes">
@@ -205,18 +233,9 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
    </svg>
   </div>
   <div>
-   <h2>57 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média da Brooklyn Barber Shop no Google é 4,9.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Brooklyn%20Barber%20Shop%20R.%20dos%20Imigrantes%2C%20304%20-%20sala%2004%2C%20Rau%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089254-430" target="_blank" rel="noopener">Ler no Google Maps</a></div>
-  </div>
- </div>
-</section>
-<section class="sec" id="visite">
- <div class="wrap">
-  <h2>Onde fica a barbearia</h2>
-  <div class="vis">
-   <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>Fechado</span></li><li data-d="2"><span>Terça</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="3"><span>Quarta</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="4"><span>Quinta</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="5"><span>Sexta</span><span>9h às 12h e 13h30 às 20h</span></li><li data-d="6"><span>Sábado</span><span>9h às 15h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
-   <div class="card onde"><h3>Onde fica</h3><address>R. dos Imigrantes, 304, sala 04, Rau<br>Jaraguá do Sul, SC, 89254-430</address><div class="tels"><a href="https://wa.me/5547996994424" target="_blank" rel="noopener">(47) 99699-4424, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Brooklyn%20Barber%20Shop%20R.%20dos%20Imigrantes%2C%20304%20-%20sala%2004%2C%20Rau%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089254-430" target="_blank" rel="noopener">Como chegar</a></div></div>
+   <h2>57 clientes já avaliaram</h2>
+   <p class="sub" style="opacity:1">Nota 4,9 no Google. Barbeiro bom a gente descobre pela indicação e pela nota.</p>
+   <div class="caixa"><p>O que o pessoal escreveu está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Brooklyn%20Barber%20Shop%20R.%20dos%20Imigrantes%2C%20304%20-%20sala%2004%2C%20Rau%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089254-430" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
@@ -224,11 +243,11 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
 <footer>
  <div class="wrap">
   <b>Brooklyn Barber Shop</b>
-  <p>Barbearia em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da Brooklyn Barber Shop no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Barbearia no bairro Rau, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil da Brooklyn Barber Shop no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
-<a class="fab" id="fab" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Marcar horário</a>
+<a class="fab" id="fab" href="https://wa.me/5547996994424?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Brooklyn%20Barber%20Shop%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Marcar</a>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){

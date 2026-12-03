@@ -6,11 +6,12 @@
 <title>Óptica Machota | Ótica em Jaraguá do Sul</title>
 <meta name="description" content="Óptica Machota, ótica em Jaraguá do Sul. Nota 5,0 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#FFFFFF">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Archivo",system-ui,sans-serif;--body:"Archivo",system-ui,sans-serif;--dw:800;--dls:-.025em;--ink:#12233F;--paper:#F7FAFD;--hero-bg:#FFFFFF;--acc:#12233F;--acc-d:#0A1628;--ped-bg:#12233F;--av-bg:#F6D44B;--av-ink:#12233F;--line:#D3DDEA;--k1:#DDEEFB;--k2:#F6D44B;--k3:#E7ECF3;--k4:#FFE9D6;--k5:#E9F6EF;--onde-bg:#EEF5FC;--foot-bg:#12233F;--foot-ink:#C9D5E6;--cr:22px;--pill-bg:#F2F6FB;--h1:clamp(2.3rem,9.4vw,5.2rem);--h1d:clamp(2.6rem,3.8vw,3.7rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -162,28 +175,34 @@ body{font-stretch:100%}
  <div class="wrap marca"><b>Óptica Machota</b><a href="#visite">Contato</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Óculos de grau,</span><span>de sol e lentes.</span></h1>
-   <p class="lead">A Óptica Machota fica na Rua Quintino Bocaiúva, no Centro, em Jaraguá do Sul. Peça seu orçamento pelo WhatsApp.</p>
+   <h1><span>Seu próximo óculos</span><span>começa aqui.</span></h1>
+   <p class="lead">A Óptica Machota fica no Centro. Peça seu orçamento pelo WhatsApp.</p>
    <div class="estado" id="estado" hidden>Confira os horários</div>
    <div class="acoes">
     <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
-    <a class="btn btn-line" href="#vitrine">Ver produtos</a>
+    <a class="btn btn-line" href="#vitrine">Ver os produtos</a>
    </div>
-   <p class="nota-linha">Nota 5,0 no Google, com 614 avaliações.</p>
+   <p class="nota-linha">Nota 5,0 no Google, de 614 avaliações.</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330" class="snellen"><rect x="40" y="6" width="280" height="318" rx="16" fill="#fff" style="stroke:var(--line)" stroke-width="3"/><text x="180" y="96" font-size="78" text-anchor="middle">E</text><text x="180" y="158" font-size="44" text-anchor="middle" letter-spacing="12">F P</text><text x="180" y="206" font-size="32" text-anchor="middle" letter-spacing="10">T O Z</text><text x="180" y="244" font-size="24" text-anchor="middle" letter-spacing="8">L P E D</text><text x="180" y="276" font-size="17" text-anchor="middle" letter-spacing="7">P E C F D</text><text x="180" y="302" font-size="12" text-anchor="middle" letter-spacing="6">E D F C Z P</text><g class="lupa"><use href="#i-grau" x="40" y="128" width="280" height="200"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330" class="snellen"><rect x="40" y="6" width="280" height="318" rx="16" fill="#fff" style="stroke:var(--line)" stroke-width="3"/><text x="180" y="96" font-size="78" text-anchor="middle">E</text><text x="180" y="158" font-size="44" text-anchor="middle" letter-spacing="12">F P</text><text x="180" y="206" font-size="32" text-anchor="middle" letter-spacing="10">T O Z</text><text x="180" y="244" font-size="24" text-anchor="middle" letter-spacing="8">L P E D</text><text x="180" y="276" font-size="17" text-anchor="middle" letter-spacing="7">P E C F D</text><text x="180" y="302" font-size="12" text-anchor="middle" letter-spacing="6">E D F C Z P</text><g class="lupa"><use href="#i-grau" x="40" y="128" width="280" height="200"/></g></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>O que procurar na loja</h2><p class="sub">Exemplos do que uma ótica costuma oferecer. As imagens são ilustrações. Marcas, modelos e serviços reais entram aqui na versão final.</p></div>
-  <div class="trilho q4" tabindex="0" role="group" aria-label="O que procurar na loja, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-grau"/></svg></div><h3>Óculos de grau</h3><p>Armações para cada rosto e lentes feitas a partir da sua receita.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20%C3%B3culos%20de%20grau." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-sol"/></svg></div><h3>Óculos de sol</h3><p>Modelos para o dia a dia e para a viagem.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20%C3%B3culos%20de%20sol." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-lentes"/></svg></div><h3>Lentes de contato</h3><p>Tire dúvidas sobre tipos de lente e adaptação.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20lentes%20de%20contato." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-ajuste"/></svg></div><h3>Ajustes e consertos</h3><p>Parafuso solto, plaqueta gasta ou armação torta.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20ajustes." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>O que procurar na loja</h2><p class="sub">Grau, sol e lentes. Dá uma olhada e pede um orçamento.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho q4" tabindex="0" role="group" aria-label="O que procurar na loja, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-grau"/></svg></div><h3>Óculos de grau</h3><p>Armação pro seu rosto e lentes de acordo com a sua receita.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20%C3%B3culos%20de%20grau." target="_blank" rel="noopener">Pedir orçamento</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-sol"/></svg></div><h3>Óculos de sol</h3><p>Pro dia a dia e pra viagem.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20%C3%B3culos%20de%20sol." target="_blank" rel="noopener">Perguntar dos modelos</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-lentes"/></svg></div><h3>Lentes de contato</h3><p>Tira dúvida de tipo e adaptação.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20lentes%20de%20contato." target="_blank" rel="noopener">Tirar dúvidas</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-ajuste"/></svg></div><h3>Ajustes</h3><p>Parafuso solto, plaqueta gasta, armação torta.</p><a class="link" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20queria%20saber%20sobre%20ajustes." target="_blank" rel="noopener">Pedir ajuste</a></article></div>
+ </div>
+</section>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Com calma</span><h2>Escolher óculos é escolher como você se vê</h2></div>
+  <div class="so-c"><p>Experimenta, compara, pergunta. Sem pressa.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Peça um orçamento</h2><p class="sub">Conte o que você procura. A mensagem sai pronta para o WhatsApp da ótica e você pode editar antes de enviar.</p></div>
+  <div><h2>Pede um orçamento</h2><p class="sub">Conta o que você procura. A mensagem já vai pronta pro WhatsApp, dá pra mudar antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
    <fieldset><legend>O que você procura?</legend><div class="chips"><label><input type="radio" name="o" value="óculos de grau" checked><span>Óculos de grau</span></label><label><input type="radio" name="o" value="óculos de sol"><span>Óculos de sol</span></label><label><input type="radio" name="o" value="lentes de contato"><span>Lentes de contato</span></label><label><input type="radio" name="o" value="um ajuste ou conserto"><span>Ajuste ou conserto</span></label></div></fieldset><div class="dois"><div><label class="lb" for="s1">Já tem receita?</label><select id="s1"><option value="">Prefiro não dizer</option><option value=" Já tenho a receita.">Sim, tenho</option><option value=" Ainda não tenho receita.">Ainda não</option></select></div><div><label class="lb" for="d">Quando quer passar na loja?</label><input type="date" id="d"></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
@@ -203,16 +222,16 @@ body{font-stretch:100%}
   </div>
   <div>
    <h2>614 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média da Óptica Machota no Google é 5,0.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ptica%20Machota%20R.%20Quintino%20Bocai%C3%BAva%2C%20281%20-%20Sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-701" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+   <p class="sub" style="opacity:1">Nota 5,0 no Google. A nota do Google ajuda a escolher onde ir.</p>
+   <div class="caixa"><p>O que o pessoal escreveu está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ptica%20Machota%20R.%20Quintino%20Bocai%C3%BAva%2C%20281%20-%20Sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-701" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
 <section class="sec" id="visite">
  <div class="wrap">
-  <h2>Venha experimentar</h2>
+  <h2>Vem experimentar</h2>
   <div class="vis">
-   <div class="card horas"><h3>Horários</h3><p class="cons">Consulte os horários de atendimento pelo WhatsApp.</p></div>
+   <div class="card horas"><h3>Horários</h3><p class="cons">Horário? Pergunta no WhatsApp que a gente responde.</p></div>
    <div class="card onde"><h3>Onde fica</h3><address>R. Quintino Bocaiúva, 281, Sala 05, Centro<br>Jaraguá do Sul, SC, 89251-701</address><div class="tels"><a href="https://wa.me/5547992896812" target="_blank" rel="noopener">(47) 99289-6812, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ptica%20Machota%20R.%20Quintino%20Bocai%C3%BAva%2C%20281%20-%20Sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-701" target="_blank" rel="noopener">Como chegar</a></div></div>
   </div>
  </div>
@@ -221,8 +240,8 @@ body{font-stretch:100%}
 <footer>
  <div class="wrap">
   <b>Óptica Machota</b>
-  <p>Ótica em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da Óptica Machota no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Ótica no Centro, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil da Óptica Machota no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/5547992896812?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20%C3%93ptica%20Machota%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Orçamento</a>

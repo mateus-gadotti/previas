@@ -6,11 +6,12 @@
 <title>Ipê Floricultura | Floricultura em Jaraguá do Sul</title>
 <meta name="description" content="Ipê Floricultura, floricultura em Jaraguá do Sul. Nota 4,8 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#FFF7D6">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Bodoni Moda",Didot,serif;--body:"Karla",system-ui,sans-serif;--dw:500;--dls:-.03em;--ink:#1F3527;--paper:#FBFAF6;--hero-bg:#FFF7D6;--acc:#5E4B12;--acc-d:#47380C;--ped-bg:#3E6B2C;--av-bg:#DDEBD6;--av-ink:#1F3527;--line:#D5DCCD;--k1:#FFF0B8;--k2:#E6DDF3;--k3:#DDEBD6;--k4:#FBDCE3;--k5:#F2E9DC;--onde-bg:#FFF7D6;--foot-bg:#1F3527;--foot-ink:#D2DDD2;--cr:120px 120px 26px 26px;--pill-bg:#fff;--h1:clamp(2.4rem,9.8vw,5.4rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -162,33 +175,48 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
  <div class="wrap marca"><b>Ipê Floricultura</b><a href="#visite">Horários</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Flores para hoje</span><span>e para a data especial.</span></h1>
-   <p class="lead">A Ipê Floricultura fica na Avenida Marechal Deodoro da Fonseca, no Centro, em Jaraguá do Sul. Para encomendar, é só chamar no WhatsApp.</p>
+   <h1><span>Flor tem coisa</span><span>pra dizer.</span></h1>
+   <p class="lead">Na Ipê Floricultura, no Centro, em Jaraguá do Sul, flor é presente, é parabéns, é pedido de desculpa. Conta pra quem é e o que você quer que a pessoa sinta.</p>
    <div class="estado" id="estado">Confira os horários</div>
    <div class="acoes">
-    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar flores</a>
-    <a class="btn btn-line" href="#vitrine">Ver ocasiões</a>
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Contar pra quem é a flor</a>
+    <a class="btn btn-line" href="#vitrine">Ver as ocasiões</a>
    </div>
-   <p class="nota-linha">Nota 4,8 no Google, com 45 avaliações.</p>
+   <p class="nota-linha">Nota 4,8 no Google (45 avaliações).</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><path d="M40 324V150a140 140 0 0 1 280 0v174Z" fill="#fff" style="stroke:var(--acc)" stroke-width="3"/><path d="M58 324V152a122 122 0 0 1 244 0v172" fill="none" style="stroke:var(--line)" stroke-width="2"/><g class="caule" style="animation-delay:.9s"><use href="#i-buque" x="90" y="70" width="180" height="180"/></g><g class="it" style="animation-delay:1.25s"><use href="#i-planta" x="36" y="212" width="110" height="110"/></g><g class="it" style="animation-delay:1.35s"><use href="#i-arranjo" x="214" y="208" width="114" height="114"/></g><rect x="40" y="318" width="280" height="6" style="fill:var(--acc)"/></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><path d="M40 324V150a140 140 0 0 1 280 0v174Z" fill="#fff" style="stroke:var(--acc)" stroke-width="3"/><path d="M58 324V152a122 122 0 0 1 244 0v172" fill="none" style="stroke:var(--line)" stroke-width="2"/><g class="caule" style="animation-delay:.9s"><use href="#i-buque" x="90" y="70" width="180" height="180"/></g><g class="it" style="animation-delay:1.25s"><use href="#i-planta" x="36" y="212" width="110" height="110"/></g><g class="it" style="animation-delay:1.35s"><use href="#i-arranjo" x="214" y="208" width="114" height="114"/></g><rect x="40" y="318" width="280" height="6" style="fill:var(--acc)"/></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Feito pra você</span><h2>Menos catálogo, mais sentimento</h2></div>
+  <div class="so-c"><p>Chama no WhatsApp e conta: pra quem é a flor, a data e o que você quer dizer. A gente monta algo que tenha a sua cara.</p><p>Quer escrever o cartão? Melhor ainda.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
+ </div>
+</section>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>Para cada ocasião</h2><p class="sub">Exemplos do que uma floricultura costuma montar. As imagens são ilustrações. As flores e os arranjos reais entram aqui na versão final.</p></div>
-  <div class="trilho " tabindex="0" role="group" aria-label="Para cada ocasião, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-buque"/></svg></div><h3>Buquês</h3><p>Para aniversário, namoro ou para agradecer alguém.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20buqu%C3%AAs." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-arranjo"/></svg></div><h3>Arranjos</h3><p>Flores em vaso para a mesa, o escritório ou um evento.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20arranjos." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-planta"/></svg></div><h3>Plantas</h3><p>Vasos para casa e para presente.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20plantas." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-presente"/></svg></div><h3>Presentes</h3><p>Flor com cartão, caixa ou outro mimo junto.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20presentes%20com%20flores." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-coroa"/></svg></div><h3>Coroas de homenagem</h3><p>Atendimento com cuidado para despedidas.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20coroas%20de%20homenagem." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>Flor pra cada momento</h2><p class="sub">Buquê, arranjo, planta ou um presente com cartão. Escolhe e conta o recado.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho " tabindex="0" role="group" aria-label="Flor pra cada momento, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-buque"/></svg></div><h3>Buquês</h3><p>Pra dizer eu te amo, parabéns ou desculpa. Você conta o recado e a gente escolhe as flores.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20buqu%C3%AAs." target="_blank" rel="noopener">Quero um buquê</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-arranjo"/></svg></div><h3>Arranjos</h3><p>Flor em vaso pra mesa, pro escritório, pra festa. Diz o lugar e o tamanho.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20arranjos." target="_blank" rel="noopener">Pedir um arranjo</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-planta"/></svg></div><h3>Plantas</h3><p>Pra casa nova, pra desejar sorte ou pra quem gosta de cuidar. Pergunta o que tem hoje.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20plantas." target="_blank" rel="noopener">Ver o que tem</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-presente"/></svg></div><h3>Presentes</h3><p>Flor com cartão, e algo junto se você quiser. O cartão leva as suas palavras.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20presentes%20com%20flores." target="_blank" rel="noopener">Montar um presente</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-coroa"/></svg></div><h3>Coroas de homenagem</h3><p>Pra um momento difícil, atendimento com calma e respeito. Pode chamar, sem pressa.</p><a class="link" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20queria%20saber%20sobre%20coroas%20de%20homenagem." target="_blank" rel="noopener">Falar com a casa</a></article></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Monte seu pedido</h2><p class="sub">Escolha o tipo, a ocasião e a data. A mensagem sai pronta para o WhatsApp da floricultura e você pode editar antes de enviar.</p></div>
+  <div><h2>Conta pra quem é</h2><p class="sub">Escolhe aqui e a mensagem já vai pronta pro WhatsApp. Dá pra mudar o texto antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
-   <fieldset><legend>O que você quer encomendar?</legend><div class="chips"><label><input type="radio" name="o" value="um buquê" checked><span>Buquê</span></label><label><input type="radio" name="o" value="um arranjo"><span>Arranjo</span></label><label><input type="radio" name="o" value="uma planta"><span>Planta</span></label><label><input type="radio" name="o" value="um presente com flores"><span>Presente</span></label><label><input type="radio" name="o" value="uma coroa de homenagem"><span>Coroa de homenagem</span></label></div></fieldset><div class="dois"><div><label class="lb" for="s1">Qual a ocasião?</label><select id="s1"><option value="">Prefiro não dizer</option><option value="aniversário">Aniversário</option><option value="namoro">Namoro</option><option value="agradecimento">Agradecimento</option><option value="nascimento">Nascimento</option><option value="homenagem">Homenagem</option></select></div><div><label class="lb" for="d">Para quando?</label><input type="date" id="d"></div></div>
+   <fieldset><legend>O que você quer encomendar?</legend><div class="chips"><label><input type="radio" name="o" value="um buquê" checked><span>Buquê</span></label><label><input type="radio" name="o" value="um arranjo"><span>Arranjo</span></label><label><input type="radio" name="o" value="uma planta"><span>Planta</span></label><label><input type="radio" name="o" value="um presente com flores"><span>Presente</span></label><label><input type="radio" name="o" value="uma coroa de homenagem"><span>Coroa de homenagem</span></label></div></fieldset><div class="dois"><div><label class="lb" for="s1">Qual é a ocasião?</label><select id="s1"><option value="">Prefiro não dizer</option><option value="aniversário">Aniversário</option><option value="namoro">Namoro</option><option value="agradecimento">Agradecimento</option><option value="nascimento">Nascimento</option><option value="homenagem">Homenagem</option></select></div><div><label class="lb" for="d">Pra quando você precisa?</label><input type="date" id="d"></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
    <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
   </form>
+ </div>
+</section>
+<section class="sec" id="visite">
+ <div class="wrap">
+  <h2>Passa aqui</h2>
+  <div class="vis">
+   <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="2"><span>Terça</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="3"><span>Quarta</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="4"><span>Quinta</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="5"><span>Sexta</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="6"><span>Sábado</span><span>8h30 às 12h30</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
+   <div class="card onde"><h3>Onde fica</h3><address>Av. Mal. Deodoro da Fonseca, 1067, sala 05, Centro<br>Jaraguá do Sul, SC, 89253-100</address><div class="tels"><a href="https://wa.me/5547988436767" target="_blank" rel="noopener">(47) 98843-6767, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Ip%C3%AA%20Floricultura%20Av.%20Mal.%20Deodoro%20da%20Fonseca%2C%201067%20-%20sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089253-100" target="_blank" rel="noopener">Como chegar</a></div></div>
+  </div>
  </div>
 </section>
 <section class="sec" id="avaliacoes">
@@ -202,18 +230,9 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
    </svg>
   </div>
   <div>
-   <h2>45 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média da Ipê Floricultura no Google é 4,8.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Ip%C3%AA%20Floricultura%20Av.%20Mal.%20Deodoro%20da%20Fonseca%2C%201067%20-%20sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089253-100" target="_blank" rel="noopener">Ler no Google Maps</a></div>
-  </div>
- </div>
-</section>
-<section class="sec" id="visite">
- <div class="wrap">
-  <h2>Visite a floricultura</h2>
-  <div class="vis">
-   <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="2"><span>Terça</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="3"><span>Quarta</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="4"><span>Quinta</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="5"><span>Sexta</span><span>8h30 às 12h e 13h às 18h</span></li><li data-d="6"><span>Sábado</span><span>8h30 às 12h30</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
-   <div class="card onde"><h3>Onde fica</h3><address>Av. Mal. Deodoro da Fonseca, 1067, sala 05, Centro<br>Jaraguá do Sul, SC, 89253-100</address><div class="tels"><a href="https://wa.me/5547988436767" target="_blank" rel="noopener">(47) 98843-6767, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Ip%C3%AA%20Floricultura%20Av.%20Mal.%20Deodoro%20da%20Fonseca%2C%201067%20-%20sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089253-100" target="_blank" rel="noopener">Como chegar</a></div></div>
+   <h2>45 clientes já avaliaram</h2>
+   <p class="sub" style="opacity:1">Nota 4,8 no Google. Flor é presente, então a opinião de quem já comprou conta.</p>
+   <div class="caixa"><p>O que o pessoal escreveu está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Ip%C3%AA%20Floricultura%20Av.%20Mal.%20Deodoro%20da%20Fonseca%2C%201067%20-%20sala%2005%2C%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089253-100" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
@@ -221,8 +240,8 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
 <footer>
  <div class="wrap">
   <b>Ipê Floricultura</b>
-  <p>Floricultura em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da Ipê Floricultura no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Floricultura no Centro, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil da Ipê Floricultura no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/5547988436767?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Ip%C3%AA%20Floricultura%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Encomendar</a>

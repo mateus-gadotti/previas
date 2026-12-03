@@ -6,11 +6,12 @@
 <title>L&amp;D Cabeleireiros | Salão de beleza em Jaraguá do Sul</title>
 <meta name="description" content="L&amp;D Cabeleireiros, salão de beleza em Jaraguá do Sul. Nota 4,9 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#E4EFEC">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Italiana",Didot,serif;--body:"Jost",system-ui,sans-serif;--dls:.0em;--ink:#3B1726;--paper:#FDF8F6;--hero-bg:#E4EFEC;--acc:#1F5C57;--acc-d:#164541;--ped-bg:#1F5C57;--av-bg:#F4D6CC;--av-ink:#3B1726;--line:#EBD3CC;--k1:#F4D6CC;--k2:#E9D8EC;--k3:#F7E7C9;--k4:#E2EBE4;--k5:#F9DDE3;--onde-bg:#E4EFEC;--foot-bg:#3B1726;--foot-ink:#EAD2DA;--cr:999px 999px 30px 30px;--pill-bg:#fff;--ic-a:#1F5C57;--h1lh:1.02;--h1:clamp(2.6rem,11vw,6rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -162,33 +175,39 @@ h1,h2{font-weight:400}
  <div class="wrap marca"><b>L&amp;D Cabeleireiros</b><a href="#visite">Horários</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Seu horário</span><span>no salão.</span></h1>
-   <p class="lead">O L&amp;D Cabeleireiros fica na Rua Expedicionário Antônio Carlos Ferreira, no bairro Nova Brasília, em Jaraguá do Sul. Para agendar, é só chamar no WhatsApp.</p>
+   <h1><span>Cabelo do jeito</span><span>que você pediu.</span></h1>
+   <p class="lead">O L&amp;D Cabeleireiros fica no bairro Nova Brasília e atende de segunda a sexta, das 9h às 18h30, e aos sábados, das 8h às 12h. Agenda pelo WhatsApp.</p>
    <div class="estado" id="estado">Confira os horários</div>
    <div class="acoes">
-    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar horário</a>
-    <a class="btn btn-line" href="#vitrine">Ver serviços</a>
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar meu horário</a>
+    <a class="btn btn-line" href="#vitrine">Ver os serviços</a>
    </div>
-   <p class="nota-linha">Nota 4,9 no Google, com 165 avaliações.</p>
+   <p class="nota-linha">Nota 4,9 no Google, de 165 avaliações.</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><rect x="40" y="18" width="280" height="300" rx="140" fill="#fff" stroke="#D4A373" stroke-width="6"/><rect x="60" y="38" width="240" height="262" rx="120" fill="#FBEFEA"/><circle class="lamp" style="animation-delay:0.80s" cx="70" cy="40" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:0.87s" cx="130" cy="22" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:0.94s" cx="180" cy="18" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.01s" cx="230" cy="22" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.08s" cx="290" cy="40" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.15s" cx="44" cy="100" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.22s" cx="316" cy="100" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.29s" cx="40" cy="170" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.36s" cx="320" cy="170" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.43s" cx="44" cy="240" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.50s" cx="316" cy="240" r="9" fill="#FFE7A8"/><g class="it" style="animation-delay:1.6s"><use href="#i-secador" x="100" y="60" width="160" height="160"/></g><g class="it" style="animation-delay:1.75s"><use href="#i-esmalte" x="80" y="186" width="100" height="100"/></g><g class="it" style="animation-delay:1.85s"><use href="#i-batom" x="182" y="186" width="100" height="100"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><rect x="40" y="18" width="280" height="300" rx="140" fill="#fff" stroke="#D4A373" stroke-width="6"/><rect x="60" y="38" width="240" height="262" rx="120" fill="#FBEFEA"/><circle class="lamp" style="animation-delay:0.80s" cx="70" cy="40" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:0.87s" cx="130" cy="22" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:0.94s" cx="180" cy="18" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.01s" cx="230" cy="22" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.08s" cx="290" cy="40" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.15s" cx="44" cy="100" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.22s" cx="316" cy="100" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.29s" cx="40" cy="170" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.36s" cx="320" cy="170" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.43s" cx="44" cy="240" r="9" fill="#FFE7A8"/><circle class="lamp" style="animation-delay:1.50s" cx="316" cy="240" r="9" fill="#FFE7A8"/><g class="it" style="animation-delay:1.6s"><use href="#i-secador" x="100" y="60" width="160" height="160"/></g><g class="it" style="animation-delay:1.75s"><use href="#i-esmalte" x="80" y="186" width="100" height="100"/></g><g class="it" style="animation-delay:1.85s"><use href="#i-batom" x="182" y="186" width="100" height="100"/></g></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>Serviços</h2><p class="sub">Exemplos do que um salão de beleza costuma oferecer. As imagens são ilustrações. Os serviços e os valores reais entram aqui na versão final.</p></div>
-  <div class="trilho " tabindex="0" role="group" aria-label="Serviços, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-secador"/></svg></div><h3>Corte e escova</h3><p>Corte, escova e finalização.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20corte%20e%20escova." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-tinta"/></svg></div><h3>Coloração</h3><p>Mechas, luzes ou cor inteira.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20colora%C3%A7%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-esmalte"/></svg></div><h3>Manicure e pedicure</h3><p>Unhas das mãos e dos pés.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20manicure%20e%20pedicure." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-escova"/></svg></div><h3>Tratamentos</h3><p>Hidratação e tratamentos para o cabelo.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20tratamentos%20capilares." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-batom"/></svg></div><h3>Maquiagem</h3><p>Para festa, formatura ou casamento.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20maquiagem." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>Cuidados</h2><p class="sub">Do básico ao dia especial.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho " tabindex="0" role="group" aria-label="Cuidados, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-secador"/></svg></div><h3>Corte e escova</h3><p>Pra mudar o visual ou só dar um jeito.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20corte%20e%20escova." target="_blank" rel="noopener">Agendar corte</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-tinta"/></svg></div><h3>Coloração</h3><p>Cor nova, retoque ou luzes. Conta o que você imagina.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20colora%C3%A7%C3%A3o." target="_blank" rel="noopener">Falar de cor</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-esmalte"/></svg></div><h3>Manicure e pedicure</h3><p>Mãos e pés cuidados.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20manicure%20e%20pedicure." target="_blank" rel="noopener">Agendar unhas</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-escova"/></svg></div><h3>Tratamentos</h3><p>Hidratação e cuidados pro cabelo. Pergunta o que cabe no seu.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20tratamentos%20capilares." target="_blank" rel="noopener">Perguntar dos tratamentos</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-batom"/></svg></div><h3>Maquiagem</h3><p>Pra festa, formatura ou um dia importante. Pergunta se a casa faz.</p><a class="link" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20queria%20saber%20sobre%20maquiagem." target="_blank" rel="noopener">Perguntar da maquiagem</a></article></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Agende seu horário</h2><p class="sub">Escolha o serviço e o dia. A mensagem sai pronta para o WhatsApp do salão e você pode editar antes de enviar.</p></div>
+  <div><h2>Vamos combinar?</h2><p class="sub">Escolhe o serviço e o dia. A mensagem já vai pronta pro WhatsApp, dá pra mudar antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
-   <fieldset><legend>Qual serviço?</legend><div class="chips"><label><input type="radio" name="o" value="um corte" checked><span>Corte</span></label><label><input type="radio" name="o" value="uma escova"><span>Escova</span></label><label><input type="radio" name="o" value="coloração"><span>Coloração</span></label><label><input type="radio" name="o" value="manicure"><span>Manicure</span></label><label><input type="radio" name="o" value="pedicure"><span>Pedicure</span></label><label><input type="radio" name="o" value="maquiagem"><span>Maquiagem</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Melhor período</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
+   <fieldset><legend>Qual serviço?</legend><div class="chips"><label><input type="radio" name="o" value="um corte" checked><span>Corte</span></label><label><input type="radio" name="o" value="uma escova"><span>Escova</span></label><label><input type="radio" name="o" value="coloração"><span>Coloração</span></label><label><input type="radio" name="o" value="manicure"><span>Manicure</span></label><label><input type="radio" name="o" value="pedicure"><span>Pedicure</span></label><label><input type="radio" name="o" value="maquiagem"><span>Maquiagem</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Que período é melhor?</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
    <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
   </form>
+ </div>
+</section>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Do seu jeito</span><h2>Cabelo é pessoal</h2></div>
+  <div class="so-c"><p>Conta o que você gosta e o que não quer de jeito nenhum. A conversa vem antes da tesoura.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
  </div>
 </section>
 <section class="sec" id="avaliacoes">
@@ -203,14 +222,14 @@ h1,h2{font-weight:400}
   </div>
   <div>
    <h2>165 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média do L&amp;D Cabeleireiros no Google é 4,9.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=L%26D%20Cabeleireiros%20R.%20Expedicion%C3%A1rio%20Ant%C3%B4nio%20Carlos%20Ferreira%2C%20799%20-%20Nova%20Bras%C3%ADlia%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089252-168" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+   <p class="sub" style="opacity:1">Nota 4,9 no Google. Em salão, quem já foi é quem melhor indica.</p>
+   <div class="caixa"><p>O que o pessoal escreveu está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=L%26D%20Cabeleireiros%20R.%20Expedicion%C3%A1rio%20Ant%C3%B4nio%20Carlos%20Ferreira%2C%20799%20-%20Nova%20Bras%C3%ADlia%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089252-168" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
 <section class="sec" id="visite">
  <div class="wrap">
-  <h2>Venha ao salão</h2>
+  <h2>Vem nos visitar</h2>
   <div class="vis">
    <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>9h às 18h30</span></li><li data-d="2"><span>Terça</span><span>9h às 18h30</span></li><li data-d="3"><span>Quarta</span><span>9h às 18h30</span></li><li data-d="4"><span>Quinta</span><span>9h às 18h30</span></li><li data-d="5"><span>Sexta</span><span>9h às 18h30</span></li><li data-d="6"><span>Sábado</span><span>8h às 12h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
    <div class="card onde"><h3>Onde fica</h3><address>R. Expedicionário Antônio Carlos Ferreira, 799, Nova Brasília<br>Jaraguá do Sul, SC, 89252-168</address><div class="tels"><a href="https://wa.me/5547991111582" target="_blank" rel="noopener">(47) 99111-1582, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=L%26D%20Cabeleireiros%20R.%20Expedicion%C3%A1rio%20Ant%C3%B4nio%20Carlos%20Ferreira%2C%20799%20-%20Nova%20Bras%C3%ADlia%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089252-168" target="_blank" rel="noopener">Como chegar</a></div></div>
@@ -221,8 +240,8 @@ h1,h2{font-weight:400}
 <footer>
  <div class="wrap">
   <b>L&amp;D Cabeleireiros</b>
-  <p>Salão de beleza em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil do L&amp;D Cabeleireiros no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Salão de beleza no bairro Nova Brasília, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil do L&amp;D Cabeleireiros no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/5547991111582?text=Ol%C3%A1%21%20Vi%20o%20site%20do%20L%26D%20Cabeleireiros%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a>

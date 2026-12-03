@@ -6,11 +6,12 @@
 <title>LS Car Mecânica e Auto Center | Oficina mecânica em Jaraguá do Sul</title>
 <meta name="description" content="LS Car Mecânica e Auto Center, oficina mecânica em Jaraguá do Sul. Nota 4,9 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#E9ECF0">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Barlow Condensed",Impact,sans-serif;--body:"Barlow",system-ui,sans-serif;--dw:800;--dls:0;--dcase:uppercase;--ink:#20242A;--paper:#F4F5F7;--hero-bg:#E9ECF0;--acc:#20242A;--acc-d:#0F1215;--ped-bg:#20242A;--av-bg:#F2C230;--av-ink:#20242A;--line:#CDD2D9;--k1:#F2C230;--k2:#DDE3EA;--k3:#FFFFFF;--k4:#E4E8EE;--k5:#FBE7A6;--onde-bg:#E9ECF0;--foot-bg:#20242A;--foot-ink:#C9CED6;--cr:6px;--fr:8px;--br:8px;--chr:6px;--pill-bg:#fff;--ic-a:#F2C230;--h1lh:.92;--h1:clamp(2.9rem,12.4vw,6.6rem);--h1d:clamp(3.2rem,5.6vw,5.6rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -161,33 +174,39 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
  <div class="wrap marca"><b>LS Car Mecânica e Auto Center</b><a href="#visite">Horários</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Revisão, freio</span><span>e troca de óleo.</span></h1>
-   <p class="lead">A LS Car Mecânica e Auto Center fica na Rua Heinrich August Lessmann, no bairro Centenário, em Jaraguá do Sul. Peça um orçamento pelo WhatsApp.</p>
+   <h1><span>Da revisão ao conserto,</span><span>no Centenário.</span></h1>
+   <p class="lead">A LS Car abre às 7h30 de segunda a sexta, no Centenário. Fala com a gente no WhatsApp, conta o que o carro tem e combina o horário.</p>
    <div class="estado" id="estado">Confira os horários</div>
    <div class="acoes">
-    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
-    <a class="btn btn-line" href="#vitrine">Ver serviços</a>
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Falar com a oficina</a>
+    <a class="btn btn-line" href="#vitrine">Ver o que fazemos</a>
    </div>
-   <p class="nota-linha">Nota 4,9 no Google, com 90 avaliações.</p>
+   <p class="nota-linha">Nota 4,9 no Google (90 avaliações).</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 310"><rect x="10" y="10" width="340" height="280" rx="6" fill="#C9CFD7"/><g class="porta"><rect x="20" y="20" width="320" height="16" rx="2"/><rect x="20" y="42" width="320" height="16" rx="2"/><rect x="20" y="64" width="320" height="16" rx="2"/><rect x="20" y="86" width="320" height="16" rx="2"/><rect x="20" y="108" width="320" height="16" rx="2"/><rect x="20" y="130" width="320" height="16" rx="2"/><rect x="20" y="152" width="320" height="16" rx="2"/><rect x="20" y="174" width="320" height="16" rx="2"/></g><rect x="10" y="286" width="340" height="14" fill="#20242A"/><g class="carro"><path d="M30 250c0-22 14-30 30-34l40-30c10-8 22-12 40-12h70c20 0 32 6 44 18l26 26c20 2 40 10 40 32v14H30Z" style="fill:var(--ic-a)"/><path d="M110 196c8-6 18-10 32-10h28v34h-86Z" fill="#CFE3F5"/><path d="M182 186h28c14 0 22 4 30 12l20 22h-78Z" fill="#CFE3F5"/><rect x="30" y="252" width="300" height="12" rx="4" fill="#2B2F36"/><circle cx="100" cy="266" r="26" fill="#2B2F36"/><circle cx="100" cy="266" r="11" fill="#C7CED6"/><circle cx="270" cy="266" r="26" fill="#2B2F36"/><circle cx="270" cy="266" r="11" fill="#C7CED6"/><rect x="300" y="226" width="22" height="10" rx="3" fill="#FFE7A8"/></g><g class="it" style="animation-delay:1.5s"><use href="#i-chave" x="250" y="24" width="90" height="90"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 310"><rect x="10" y="10" width="340" height="280" rx="6" fill="#C9CFD7"/><g class="porta"><rect x="20" y="20" width="320" height="16" rx="2"/><rect x="20" y="42" width="320" height="16" rx="2"/><rect x="20" y="64" width="320" height="16" rx="2"/><rect x="20" y="86" width="320" height="16" rx="2"/><rect x="20" y="108" width="320" height="16" rx="2"/><rect x="20" y="130" width="320" height="16" rx="2"/><rect x="20" y="152" width="320" height="16" rx="2"/><rect x="20" y="174" width="320" height="16" rx="2"/></g><rect x="10" y="286" width="340" height="14" fill="#20242A"/><g class="carro"><path d="M30 250c0-22 14-30 30-34l40-30c10-8 22-12 40-12h70c20 0 32 6 44 18l26 26c20 2 40 10 40 32v14H30Z" style="fill:var(--ic-a)"/><path d="M110 196c8-6 18-10 32-10h28v34h-86Z" fill="#CFE3F5"/><path d="M182 186h28c14 0 22 4 30 12l20 22h-78Z" fill="#CFE3F5"/><rect x="30" y="252" width="300" height="12" rx="4" fill="#2B2F36"/><circle cx="100" cy="266" r="26" fill="#2B2F36"/><circle cx="100" cy="266" r="11" fill="#C7CED6"/><circle cx="270" cy="266" r="26" fill="#2B2F36"/><circle cx="270" cy="266" r="11" fill="#C7CED6"/><rect x="300" y="226" width="22" height="10" rx="3" fill="#FFE7A8"/></g><g class="it" style="animation-delay:1.5s"><use href="#i-chave" x="250" y="24" width="90" height="90"/></g></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>Serviços</h2><p class="sub">Exemplos do que uma oficina mecânica costuma fazer. As imagens são ilustrações. Os serviços reais entram aqui na versão final.</p></div>
-  <div class="trilho " tabindex="0" role="group" aria-label="Serviços, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-chave"/></svg></div><h3>Mecânica geral</h3><p>Diagnóstico e conserto do dia a dia.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20mec%C3%A2nica%20geral." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-oleo"/></svg></div><h3>Troca de óleo</h3><p>Óleo e filtros na quilometragem certa.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20troca%20de%20%C3%B3leo." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-freio"/></svg></div><h3>Freios</h3><p>Pastilha, disco e fluido.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20freios." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-pneu"/></svg></div><h3>Suspensão</h3><p>Amortecedor, barulho e direção puxando.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20suspens%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-bateria"/></svg></div><h3>Elétrica e bateria</h3><p>Carro que não pega, luz no painel.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20parte%20el%C3%A9trica." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>Serviços do dia a dia</h2><p class="sub">Não achou o que procura? Pergunta mesmo assim.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho " tabindex="0" role="group" aria-label="Serviços do dia a dia, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-chave"/></svg></div><h3>Diagnóstico</h3><p>Carro estranho e você não sabe o que é? Conta os sintomas.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20mec%C3%A2nica%20geral." target="_blank" rel="noopener">Descrever o sintoma</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-oleo"/></svg></div><h3>Óleo e filtros</h3><p>Pergunta quando é a hora de trocar no seu carro.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20troca%20de%20%C3%B3leo." target="_blank" rel="noopener">Perguntar do óleo</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-freio"/></svg></div><h3>Freios</h3><p>Chiado, vibração ou pedal diferente? Vale conferir.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20freios." target="_blank" rel="noopener">Falar de freio</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-pneu"/></svg></div><h3>Suspensão e direção</h3><p>Carro balançando, puxando, fazendo barulho em buraco.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20suspens%C3%A3o." target="_blank" rel="noopener">Falar de suspensão</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-bateria"/></svg></div><h3>Parte elétrica</h3><p>Luz do painel, bateria fraca, algo que parou de funcionar.</p><a class="link" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20queria%20saber%20sobre%20parte%20el%C3%A9trica." target="_blank" rel="noopener">Falar da elétrica</a></article></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Peça um orçamento</h2><p class="sub">Escolha o serviço e diga qual é o carro. A mensagem sai pronta para o WhatsApp da oficina e você pode editar antes de enviar.</p></div>
+  <div><h2>Manda os detalhes</h2><p class="sub">Escolhe o assunto e diz qual é o carro. A mensagem já vai pronta pro WhatsApp, dá pra mudar antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
-   <fieldset><legend>Qual serviço?</legend><div class="chips"><label><input type="radio" name="o" value="uma revisão" checked><span>Revisão</span></label><label><input type="radio" name="o" value="troca de óleo"><span>Troca de óleo</span></label><label><input type="radio" name="o" value="freios"><span>Freios</span></label><label><input type="radio" name="o" value="suspensão"><span>Suspensão</span></label><label><input type="radio" name="o" value="parte elétrica"><span>Elétrica</span></label><label><input type="radio" name="o" value="um serviço"><span>Outro</span></label></div></fieldset><div class="dois"><div><label class="lb" for="t">Qual é o carro?</label><input type="text" id="t" placeholder="Ex.: Onix 2019" autocomplete="off" enterkeyhint="done"></div><div><label class="lb" for="s1">Quando pode trazer?</label><select id="s1"><option value="">Ainda não sei</option><option value="de manhã">De manhã</option><option value="à tarde">À tarde</option><option value="esta semana">Esta semana</option></select></div></div>
+   <fieldset><legend>Qual serviço?</legend><div class="chips"><label><input type="radio" name="o" value="uma revisão" checked><span>Revisão</span></label><label><input type="radio" name="o" value="troca de óleo"><span>Troca de óleo</span></label><label><input type="radio" name="o" value="freios"><span>Freios</span></label><label><input type="radio" name="o" value="suspensão"><span>Suspensão</span></label><label><input type="radio" name="o" value="parte elétrica"><span>Elétrica</span></label><label><input type="radio" name="o" value="um serviço"><span>Outro</span></label></div></fieldset><div class="dois"><div><label class="lb" for="t">Qual é o carro?</label><input type="text" id="t" placeholder="Ex.: Onix 2019" autocomplete="off" enterkeyhint="done"></div><div><label class="lb" for="s1">Quando você pode trazer?</label><select id="s1"><option value="">Ainda não sei</option><option value="de manhã">De manhã</option><option value="à tarde">À tarde</option><option value="esta semana">Esta semana</option></select></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
    <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
   </form>
+ </div>
+</section>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Confiança</span><h2>Carro é coisa séria, e a conversa também</h2></div>
+  <div class="so-c"><p>Você merece entender o que o carro tem. Pergunta à vontade, que a gente explica.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
  </div>
 </section>
 <section class="sec" id="avaliacoes">
@@ -201,15 +220,15 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
    </svg>
   </div>
   <div>
-   <h2>90 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média da LS Car Mecânica e Auto Center no Google é 4,9.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20R.%20Heinrich%20August%20Lessmann%2C%20367%20-%20Centen%C3%A1rio%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089256-600" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+   <h2>90 clientes já avaliaram</h2>
+   <p class="sub" style="opacity:1">Nota 4,9 no Google. Em oficina, a palavra de quem já levou o carro vale mais que propaganda.</p>
+   <div class="caixa"><p>O que os clientes escreveram está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20R.%20Heinrich%20August%20Lessmann%2C%20367%20-%20Centen%C3%A1rio%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089256-600" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
 <section class="sec" id="visite">
  <div class="wrap">
-  <h2>Onde fica a oficina</h2>
+  <h2>Como chegar até nós</h2>
   <div class="vis">
    <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>7h30 às 18h</span></li><li data-d="2"><span>Terça</span><span>7h30 às 18h</span></li><li data-d="3"><span>Quarta</span><span>7h30 às 18h</span></li><li data-d="4"><span>Quinta</span><span>7h30 às 18h</span></li><li data-d="5"><span>Sexta</span><span>7h30 às 18h</span></li><li data-d="6"><span>Sábado</span><span>Fechado</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
    <div class="card onde"><h3>Onde fica</h3><address>R. Heinrich August Lessmann, 367, Centenário<br>Jaraguá do Sul, SC, 89256-600</address><div class="tels"><a href="https://wa.me/5547992541077" target="_blank" rel="noopener">(47) 99254-1077, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20R.%20Heinrich%20August%20Lessmann%2C%20367%20-%20Centen%C3%A1rio%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089256-600" target="_blank" rel="noopener">Como chegar</a></div></div>
@@ -220,8 +239,8 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
 <footer>
  <div class="wrap">
   <b>LS Car Mecânica e Auto Center</b>
-  <p>Oficina mecânica em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da LS Car Mecânica e Auto Center no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Oficina mecânica no bairro Centenário, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil da LS Car Mecânica e Auto Center no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/5547992541077?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20LS%20Car%20Mec%C3%A2nica%20e%20Auto%20Center%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Orçamento</a>

@@ -6,11 +6,12 @@
 <title>Dra. Kamila Carelli | Clínica de estética em Jaraguá do Sul</title>
 <meta name="description" content="Dra. Kamila Carelli, clínica de estética em Jaraguá do Sul. Nota 5,0 no Google. Fale pelo WhatsApp.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="gerador" content="v3-voz">
 <meta name="theme-color" content="#E7F1EC">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Manrope:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--disp:"Gilda Display",Georgia,serif;--body:"Manrope",system-ui,sans-serif;--ink:#22382F;--paper:#FAFCFB;--hero-bg:#E7F1EC;--acc:#2E4A42;--acc-d:#20352F;--ped-bg:#2E4A42;--av-bg:#ECE6F4;--av-ink:#22382F;--line:#D3E1DA;--k1:#DCEAE3;--k2:#ECE6F4;--k3:#F3EEE4;--k4:#E1EEF3;--k5:#FFFFFF;--onde-bg:#E7F1EC;--foot-bg:#22382F;--foot-ink:#D0DED7;--cr:40px;--pill-bg:#fff;--ic-a:#8FA89B;--h1:clamp(2.4rem,9.6vw,5.2rem)}
 
@@ -136,6 +137,18 @@ footer .wrap{display:grid;gap:18px}
 footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var(--dcase,none)}
 .previa{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:.88rem;max-width:56em;opacity:.85}
 .previa strong{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
+.sobre{background:var(--paper);border-top:1px solid var(--line)}
+.so{display:grid;gap:22px}
+.so-k{display:block;font:700 .82rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.so-t h2{max-width:11em}
+.so-c p{font-size:1.14rem;line-height:1.6;max-width:34em}
+.so-c p+p{margin-top:14px}
+.rasc{font-family:"Caveat",cursive,var(--body)!important;font-weight:600;font-size:1.3rem!important;line-height:1.25!important;color:var(--acc);margin-top:18px!important;padding:10px 14px;border:2px dashed currentColor;border-radius:14px;transform:rotate(-.6deg);max-width:25em!important;opacity:.95;display:block}
+.rasc:empty{display:none}
+.vit-topo .rasc{display:inline-block;margin-top:16px!important}
+.caixa .rasc{color:var(--av-ink);font-size:1.2rem!important;margin-top:12px!important}
+@media (min-width:900px){.so{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.cx .link{text-decoration-thickness:2px}
 .fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--wa);color:#fff;text-decoration:none;font:700 1rem/1 var(--body);box-shadow:0 10px 26px rgba(15,138,75,.4);opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .2s ease-out,transform .4s var(--out),visibility 0s .4s;user-select:none;-webkit-user-select:none}
 .fab.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .fab:active{transform:scale(.96)}
@@ -158,30 +171,36 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
  <div class="wrap marca"><b>Dra. Kamila Carelli</b><a href="#visite">Horários</a></div>
  <div class="wrap g">
   <div class="txt">
-   <h1><span>Cuidados de pele</span><span>e corpo, com hora marcada.</span></h1>
-   <p class="lead">A Dra. Kamila Carelli atende na Rua João Marcatto, no Centro, em Jaraguá do Sul. Para agendar uma avaliação, é só chamar no WhatsApp.</p>
+   <h1><span>Cuidar da pele</span><span>é cuidar de você.</span></h1>
+   <p class="lead">A Dra. Kamila Carelli atende no Centro, de segunda a sexta, das 9h às 21h. O primeiro passo é uma conversa: chama no WhatsApp e agenda a sua avaliação.</p>
    <div class="estado" id="estado">Confira os horários</div>
    <div class="acoes">
-    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar avaliação</a>
-    <a class="btn btn-line" href="#vitrine">Ver tratamentos</a>
+    <a class="btn btn-wa" id="cta-topo" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Marcar avaliação</a>
+    <a class="btn btn-line" href="#vitrine">Ver os cuidados</a>
    </div>
-   <p class="nota-linha">Nota 5,0 no Google, com 133 avaliações.</p>
+   <p class="nota-linha">Nota 5,0 no Google, de 133 avaliações.</p>
   </div>
-  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><circle class="onda" style="animation-delay:0.40s" cx="180" cy="165" r="70" fill="none" stroke="#8FA89B" stroke-opacity="0.8" stroke-width="2"/><circle class="onda" style="animation-delay:0.55s" cx="180" cy="165" r="105" fill="none" stroke="#8FA89B" stroke-opacity="0.55" stroke-width="2"/><circle class="onda" style="animation-delay:0.70s" cx="180" cy="165" r="140" fill="none" stroke="#8FA89B" stroke-opacity="0.35" stroke-width="2"/><circle class="onda" style="animation-delay:0.85s" cx="180" cy="165" r="160" fill="none" stroke="#8FA89B" stroke-opacity="0.2" stroke-width="2"/><circle cx="180" cy="165" r="70" fill="#fff"/><g class="it" style="animation-delay:1.1s"><use href="#i-frasco" x="120" y="92" width="120" height="120"/></g><g class="it" style="animation-delay:1.25s"><use href="#i-folha" x="52" y="170" width="100" height="100"/></g><g class="it" style="animation-delay:1.35s"><use href="#i-pedras" x="212" y="180" width="100" height="100"/></g></svg><small>Ilustração de exemplo, não são fotos da loja.</small></div>
+  <div class="arte" aria-hidden="true"><svg viewBox="0 0 360 330"><circle class="onda" style="animation-delay:0.40s" cx="180" cy="165" r="70" fill="none" stroke="#8FA89B" stroke-opacity="0.8" stroke-width="2"/><circle class="onda" style="animation-delay:0.55s" cx="180" cy="165" r="105" fill="none" stroke="#8FA89B" stroke-opacity="0.55" stroke-width="2"/><circle class="onda" style="animation-delay:0.70s" cx="180" cy="165" r="140" fill="none" stroke="#8FA89B" stroke-opacity="0.35" stroke-width="2"/><circle class="onda" style="animation-delay:0.85s" cx="180" cy="165" r="160" fill="none" stroke="#8FA89B" stroke-opacity="0.2" stroke-width="2"/><circle cx="180" cy="165" r="70" fill="#fff"/><g class="it" style="animation-delay:1.1s"><use href="#i-frasco" x="120" y="92" width="120" height="120"/></g><g class="it" style="animation-delay:1.25s"><use href="#i-folha" x="52" y="170" width="100" height="100"/></g><g class="it" style="animation-delay:1.35s"><use href="#i-pedras" x="212" y="180" width="100" height="100"/></g></svg><small>Desenho de exemplo, não é foto da loja.</small></div>
  </div>
 </header>
 <main>
 <section class="sec" id="vitrine">
  <div class="wrap">
-  <div class="vit-topo"><h2>Tratamentos</h2><p class="sub">Exemplos do que uma clínica de estética costuma oferecer. As imagens são ilustrações. Os tratamentos reais entram aqui na versão final, com o responsável.</p></div>
-  <div class="trilho q4" tabindex="0" role="group" aria-label="Tratamentos, exemplos ilustrados. Deslize para o lado"><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-folha"/></svg></div><h3>Avaliação</h3><p>Uma conversa para entender sua pele e o que faz sentido para você.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-frasco"/></svg></div><h3>Limpeza de pele</h3><p>Para tirar impurezas e cuidar dos poros.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20limpeza%20de%20pele." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-creme"/></svg></div><h3>Tratamentos faciais</h3><p>Hidratação e outros cuidados para o rosto.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20tratamentos%20faciais." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article><article class="cx"><span class="ilus">Ilustrativo</span><div class="ic"><svg aria-hidden="true"><use href="#i-pedras"/></svg></div><h3>Corpo e relaxamento</h3><p>Massagem e cuidados corporais.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20tratamentos%20corporais." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></article></div>
+  <div class="vit-topo"><h2>Cuidados</h2><p class="sub">Cada pele é uma. Por isso tudo começa numa conversa.</p><p class="rasc">Rascunho: desenhos e lista são exemplos. Entram as fotos e os itens de vocês.</p></div>
+  <div class="trilho q4" tabindex="0" role="group" aria-label="Cuidados, exemplos ilustrados. Deslize para o lado"><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-folha"/></svg></div><h3>Avaliação</h3><p>O começo de tudo: uma conversa pra entender o que você precisa.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Marcar avaliação</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-frasco"/></svg></div><h3>Limpeza de pele</h3><p>Pra cuidar da pele do rosto.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20limpeza%20de%20pele." target="_blank" rel="noopener">Perguntar da limpeza</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-creme"/></svg></div><h3>Tratamentos faciais</h3><p>Cuidados pro rosto, de acordo com a sua pele.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20tratamentos%20faciais." target="_blank" rel="noopener">Perguntar dos faciais</a></article><article class="cx"><div class="ic"><svg aria-hidden="true"><use href="#i-pedras"/></svg></div><h3>Corpo e relaxamento</h3><p>Pra desacelerar e cuidar do corpo.</p><a class="link" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20queria%20saber%20sobre%20tratamentos%20corporais." target="_blank" rel="noopener">Perguntar do corpo</a></article></div>
+ </div>
+</section>
+<section class="sec sobre" id="sobre">
+ <div class="wrap so">
+  <div class="so-t"><span class="so-k">Primeiro passo</span><h2>Cada pele é uma</h2></div>
+  <div class="so-c"><p>Antes de qualquer tratamento, uma conversa. Você conta o que incomoda e o que espera, e a clínica explica o que faz sentido.</p><p class="rasc">Rascunho: este texto é um começo. A versão final usa as palavras de vocês.</p></div>
  </div>
 </section>
 <section class="sec on-dark" id="pedido">
  <div class="wrap enc">
-  <div><h2>Agende sua avaliação</h2><p class="sub">Escolha o assunto e o dia. A mensagem sai pronta para o WhatsApp da clínica e você pode editar antes de enviar.</p></div>
+  <div><h2>Marca a sua avaliação</h2><p class="sub">Escolhe o assunto e o dia. A mensagem já vai pronta pro WhatsApp, dá pra mudar antes de mandar.</p></div>
   <form class="form" id="form" onsubmit="return false">
-   <fieldset><legend>Sobre o que você quer saber?</legend><div class="chips"><label><input type="radio" name="o" value="uma avaliação" checked><span>Avaliação</span></label><label><input type="radio" name="o" value="limpeza de pele"><span>Limpeza de pele</span></label><label><input type="radio" name="o" value="tratamento facial"><span>Tratamento facial</span></label><label><input type="radio" name="o" value="tratamentos corporais"><span>Corpo</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Melhor período</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
+   <fieldset><legend>Sobre o que você quer saber?</legend><div class="chips"><label><input type="radio" name="o" value="uma avaliação" checked><span>Avaliação</span></label><label><input type="radio" name="o" value="limpeza de pele"><span>Limpeza de pele</span></label><label><input type="radio" name="o" value="tratamento facial"><span>Tratamento facial</span></label><label><input type="radio" name="o" value="tratamentos corporais"><span>Corpo</span></label></div></fieldset><div class="dois"><div><label class="lb" for="d">Qual dia?</label><input type="date" id="d"></div><div><label class="lb" for="s1">Que período é melhor?</label><select id="s1"><option value="">Tanto faz</option><option value="de manhã">Manhã</option><option value="à tarde">Tarde</option><option value="no fim da tarde">Fim da tarde</option></select></div></div>
    <a class="btn btn-wa" id="enviar" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
    <p class="nota">Abre o WhatsApp com o texto pronto. Nada é enviado até você apertar enviar lá.</p>
   </form>
@@ -199,14 +218,14 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
   </div>
   <div>
    <h2>133 avaliações no Google</h2>
-   <p class="sub" style="opacity:1">A nota média da Dra. Kamila Carelli no Google é 5,0.</p>
-   <div class="caixa"><p>Os comentários de clientes entram aqui, com a autorização do responsável.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Dra.%20Kamila%20Carelli%20%7C%20Cl%C3%ADnica%20de%20Est%C3%A9tica%20R.%20Jo%C3%A3o%20Marcatto%2C%203%C2%BA%20andar%2C%20sala%20303%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-670" target="_blank" rel="noopener">Ler no Google Maps</a></div>
+   <p class="sub" style="opacity:1">Nota 5,0 no Google. Cuidado com a pele é de confiança. Por isso vale ler o que outras pessoas escreveram.</p>
+   <div class="caixa"><p>O que as pacientes e os pacientes escreveram está no Google Maps.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Dra.%20Kamila%20Carelli%20%7C%20Cl%C3%ADnica%20de%20Est%C3%A9tica%20R.%20Jo%C3%A3o%20Marcatto%2C%203%C2%BA%20andar%2C%20sala%20303%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-670" target="_blank" rel="noopener">Ler as avaliações</a><p class="rasc"></p></div>
   </div>
  </div>
 </section>
 <section class="sec" id="visite">
  <div class="wrap">
-  <h2>Onde fica a clínica</h2>
+  <h2>Onde é a clínica</h2>
   <div class="vis">
    <div class="card horas"><h3>Horários</h3><ul id="horas"><li data-d="1"><span>Segunda</span><span>9h às 21h</span></li><li data-d="2"><span>Terça</span><span>9h às 21h</span></li><li data-d="3"><span>Quarta</span><span>9h às 21h</span></li><li data-d="4"><span>Quinta</span><span>9h às 21h</span></li><li data-d="5"><span>Sexta</span><span>9h às 21h</span></li><li data-d="6"><span>Sábado</span><span>Fechado</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
    <div class="card onde"><h3>Onde fica</h3><address>R. João Marcatto, 3º andar, sala 303, Centro<br>Jaraguá do Sul, SC, 89251-670</address><div class="tels"><a href="https://wa.me/5547997916342" target="_blank" rel="noopener">(47) 99791-6342, WhatsApp</a></div><div class="acoes"><a class="btn btn-acc" href="https://www.google.com/maps/search/?api=1&amp;query=Dra.%20Kamila%20Carelli%20%7C%20Cl%C3%ADnica%20de%20Est%C3%A9tica%20R.%20Jo%C3%A3o%20Marcatto%2C%203%C2%BA%20andar%2C%20sala%20303%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC%2C%2089251-670" target="_blank" rel="noopener">Como chegar</a></div></div>
@@ -217,8 +236,8 @@ footer b{font:var(--dw,400) 1.6rem/1.1 var(--disp);color:#fff;text-transform:var
 <footer>
  <div class="wrap">
   <b>Dra. Kamila Carelli</b>
-  <p>Clínica de estética em Jaraguá do Sul.</p>
-  <div class="previa"><strong>Prévia de site — proposta</strong>Esta é uma proposta de site feita com informações públicas do perfil da Dra. Kamila Carelli no Google. Os produtos e serviços mostrados são ilustrações de exemplo, sem fotos reais e sem confirmação do que a casa oferece. Não é o site oficial e ainda não foi aprovada pelo responsável.</div>
+  <p>Clínica de estética no Centro, em Jaraguá do Sul.</p>
+  <div class="previa"><strong>Prévia de site — proposta</strong>Este é um rascunho feito só com informações públicas do perfil da Dra. Kamila Carelli no Google. Os desenhos são exemplos, não são fotos de vocês, e os produtos e serviços ainda precisam ser confirmados. Não é o site oficial e ainda não foi aprovado pelo responsável.</div>
  </div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/5547997916342?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Dra.%20Kamila%20Carelli%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar</a>
